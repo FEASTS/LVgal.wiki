@@ -10,6 +10,7 @@ Current member list:
 * Luis Ho (KIAA)
 * Kohei Inayoshi (KIAA)
 * Xu Kong (USTC)
+* Cheng Li (THU)
 * _Fujia Li_ (USTC)
 * _Hangyuan Li_ (PKU/KIAA)
 * Zhiyuan Li (NJU)
