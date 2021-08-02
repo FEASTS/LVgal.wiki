@@ -144,5 +144,6 @@ ID|Name|ra|dec|cz|fHI|dHI|L
 137|MESSIER031|10.6854|41.2692|-296.0|38018.9|189.6|12.6
 138|MESSIER033|23.4617|30.6603|-182.0|12359.5|107.4|7.2
 
-*** Selection criteria:
+*** Selection criteria ***
+
 We firstly compile a master catalog of HI fluxes, combining the HI catalogs of Local Volume galaxies, including the ALFALFA extended catalog (Hoffman et al. 2019), Karachentsev et al. (2013), and Hyperleda II (Paturel et al. 2003). We select all the galaxies with fHI>50 Jy km/s, corresponding to a predicted RHI>3.3’ according to the HI size-mass relation (Wang et al. 2016, RHI is the radius where NHI = 1.27E20). Unperturbed HI disks should extend to >1.74 RHI at our targeted detection limit of 3.1E18, based on extrapolation of the median HI radial profile of galaxies. Perturbed HI disks and HI in the CGM/IGM can extend much further. We exclude NGC 598/M31/M33 which are too big and in a separate program, and select galaxies with 10° < 𝛿 < 60° and MW |b|>20°, resulting in a main sample of 136 galaxies. We further select the 55 galaxies with fHI>100 Jy km/s as the **high-priority sample**, for they have RHI>9.3’, and the most serious flux-missing problems. We plan to map a box region centered on each galaxy with a width L, where L is the higher between 1° and 8 RHI.
