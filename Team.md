@@ -7,6 +7,7 @@ Contacts:
 Current member list:
 > Note: _it_ for PhD students.
 
+* Hong Guo (SHAO)
 * Luis Ho (KIAA)
 * Kohei Inayoshi (KIAA)
 * Xu Kong (USTC)
