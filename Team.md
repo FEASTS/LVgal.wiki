@@ -17,6 +17,7 @@ Current member list:
 * _Hangyuan Li_ (PKU/KIAA)
 * Zhiyuan Li (NJU)
 * _Zezhong Liang_ (PKU/KIAA)
+* _Ziming Liu_ (NAOC)
 * Guilin Liu (USTC)
 * Li Shao (NAOC)
 * Yong Shi (NJU)
