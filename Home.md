@@ -10,13 +10,15 @@ Welcome to the FEASTS wiki!
 * Environmental effects that process galaxies to the very HI-poor regime. 
 * The continuity equation of baryonic flow from the CGM to the ISM.
 
-During the preparation of this program, we have mapped with 1-2 drift-scan depth the HI in/around
+The survey uses a fast-OTF mode, with speed equivalent to drift, and cover the same field multiple (>=5) times to reduce the contamination from RFI and other artifacts. 
+
+During the preparation of this program (winter of 2020), the survey has conducted experimental observation, mapping with 1-2 drift-scan depth the HI in/around
 * the galaxy NGC 925
 * the group NGC 4631
 ![N925](https://github.com/FEASTS/space/blob/main/image/N925.png)
 ![N4631](https://github.com/FEASTS/space/blob/main/image/N4631.png)
 
-The coming first-step plan is to map with 5 drift-scan depth:
+The next step is to map with 5 drift-scan depth:
 * 10-20 well-resolved nearby galaxies, which have characteristic RHI>3Bmaj of FAST, or have signature of extended but unconfirmed HI in the literature. 
 * A rectangular region of the Coma cluster extended from center to 5r200, and the N4636 group falling into the Virgo cluster.
 
