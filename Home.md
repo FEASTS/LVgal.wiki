@@ -10,14 +10,14 @@ Welcome to the FEASTS wiki!
 * Environmental effects that process galaxies to the very HI-poor regime. 
 * The continuity equation of baryonic flow from the CGM to the ISM.
 
-The current goal is to survey 
-* a flux limited sample of 136 nearby galaxies whose HI disks can be resolved by FAST
-* nearby land-scape environmental structures including and surrounding Coma and Virgo clusters.
+During the preparation of this program, we have mapped with 1-2 drift-scan depth the HI in/around
+* the galaxy NGC 925
+* the group NGC 4631
 
-And the first-stage plan is to map
+The coming first-step plan is to map with 5 drift-scan depth:
 * 10-20 well-resolved nearby galaxies, which have characteristic RHI>3Bmaj of FAST, or have signature of extended but unconfirmed HI in the literature. 
 * A rectangular region of the Coma cluster extended from center to 5r200, and the N4636 group falling into the Virgo cluster.
 
-During the preparation of this program, we have mapped the HI in/around
-* the galaxy NGC 925
-* the group NGC 4631
+The first-stage goal is to map with 5 drift-scan depth:
+* a flux limited sample of 136 nearby galaxies whose HI disks can be resolved by FAST.
+* nearby land-scape environmental structures including and surrounding Coma and Virgo clusters.
