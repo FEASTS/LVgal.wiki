@@ -1,4 +1,7 @@
 We welcome interested colleagues to join us and bring your expertise!
+Contacts:
+* **Jie Wang** (NAOC, co-PI, jie.wang[at]nao.cas.cn)
+* **Jing Wang** (KIAA, co-PI, jwang_astro[at]pku.edu.cn)
 
 Note: _it_ for PhD students.
 
@@ -12,8 +15,8 @@ Note: _it_ for PhD students.
 * Li Shao (NAOC)
 * Yong Shi (NJU)
 * Lister Staveley-Smith (UWA)
-* **Jie Wang** (NAOC, co-PI)
-* **Jing Wang** (KIAA, co-PI)
+* Jie Wang (NAOC)
+* Jing Wang (KIAA)
 * Ran Wang (KIAA)
 * _Dong Yang_ (PKU/KIAA)
 * Hongxin Zhang (USTC)
