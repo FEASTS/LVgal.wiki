@@ -1,5 +1,7 @@
 We welcome interested colleagues to join us and bring your expertise!
 
+Note: _it_ for PhD students.
+
 * Luis Ho (KIAA)
 * Kohei Inayoshi (KIAA)
 * Xu Kong (USTC)
