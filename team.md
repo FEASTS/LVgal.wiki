@@ -1,4 +1,4 @@
-We welcome interested colleagues to join us!
+We welcome interested colleagues to join us and bring your expertise!
 
 * Luis Ho (KIAA)
 * Kohei Inayoshi (KIAA)
