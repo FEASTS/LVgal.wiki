@@ -1,4 +1,5 @@
-We welcome interested colleagues to join us and bring your expertise!
+We welcome interested colleagues to join us and bring your expertise! 
+We encourage PhD students to work on individual galaxies as part of their thesis.
 
 Contacts:
 * **Jie Wang** (co-PI, NAOC, jie.wang[at]nao.cas.cn)
