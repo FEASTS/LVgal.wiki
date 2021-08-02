@@ -1,0 +1,18 @@
+We welcome interested colleagues to join us!
+
+* Luis Ho (KIAA)
+* Kohei Inayoshi (KIAA)
+* Xu Kong (USTC)
+* Hangyuan Li (PKU/KIAA)
+* Zhiyuan Li (NJU)
+* Zezhong Liang (PKU/KIAA)
+* Guilin Liu (USTC)
+* Li Shao (NAOC)
+* Yong Shi (NJU)
+* Lister Staveley-Smith (UWA)
+* Jie Wang (NAOC, co-PI)
+* Jing Wang (KIAA, co-PI)
+* Ran Wang (KIAA)
+* Dong Yang (PKU/KIAA)
+* Hongxin Zhang (USTC)
+* Pei Zuo (KIAA/UWA)
