@@ -3,7 +3,8 @@ Contacts:
 * **Jie Wang** (co-PI, NAOC, jie.wang[at]nao.cas.cn)
 * **Jing Wang** (co-PI, KIAA, jwang_astro[at]pku.edu.cn)
 
-Note: _it_ for PhD students.
+Current member list:
+> Note: _it_ for PhD students.
 
 * Luis Ho (KIAA)
 * Kohei Inayoshi (KIAA)
