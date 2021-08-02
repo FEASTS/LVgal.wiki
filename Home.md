@@ -13,6 +13,8 @@ Welcome to the FEASTS wiki!
 During the preparation of this program, we have mapped with 1-2 drift-scan depth the HI in/around
 * the galaxy NGC 925
 * the group NGC 4631
+![N925](https://github.com/FEASTS/space/blob/main/image/N925.png)
+![N4631](https://github.com/FEASTS/space/blob/main/image/N4631.png)
 
 The coming first-step plan is to map with 5 drift-scan depth:
 * 10-20 well-resolved nearby galaxies, which have characteristic RHI>3Bmaj of FAST, or have signature of extended but unconfirmed HI in the literature. 
