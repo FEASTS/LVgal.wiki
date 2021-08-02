@@ -6,7 +6,7 @@ Contacts:
 * **Jing Wang** (co-PI, KIAA, jwang_astro[at]pku.edu.cn)
 
 Current member list:
-> Note: _it_ for PhD students.
+> Note: _italic fonts_ mark PhD students.
 
 * Hong Guo (SHAO)
 * Luis Ho (KIAA)
