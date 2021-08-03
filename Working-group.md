@@ -3,7 +3,7 @@ Note:
 
 
 ### TWG1: data observation & processing
-> Ziming Liu, Lister Staveley-Smith, Jie Wang, Jing Wang, Dong Yang, Pei Zuo,
+> Yingjie Jing, Ziming Liu, Lister Staveley-Smith, Jie Wang, Jing Wang, Dong Yang, Pei Zuo,
 
 ### TWG2: interferometric HI data
 > Guilin Liu, Yong Shi, Hongxin Zhang
