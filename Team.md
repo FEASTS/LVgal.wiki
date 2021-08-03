@@ -1,4 +1,4 @@
-We welcome interested colleagues to join us and bring your expertise.
+We welcome interested colleagues to join us and bring expertise.
 We encourage PhD students to work on selected or individual galaxies as part of their thesis.
 
 Contacts:
