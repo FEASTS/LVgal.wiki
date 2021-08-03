@@ -1,5 +1,5 @@
 Note: 
-* The M31 & M33 group is the target of another FAST key program (>300 hours, PI: Jie Wang), so not included here.
+* The M31 & M33 group is the target of another FAST key program (>300 hours, PI: Jie Wang), so not included in this program (though they are listed at the end of this table).
 * _italics_ mark the targets with observation completed to some extent
 
 
