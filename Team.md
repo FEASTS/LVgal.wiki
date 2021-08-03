@@ -11,6 +11,7 @@ Current member list:
 * Hong Guo (SHAO)
 * Luis Ho (KIAA)
 * Kohei Inayoshi (KIAA)
+* Yingjie Jing (NAOC)
 * Xu Kong (USTC)
 * Cheng Li (THU)
 * _Fujia Li_ (USTC)
