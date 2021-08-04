@@ -6,14 +6,14 @@ Note:
 ID|Name|ra|dec|cz|fHI|dHI|L
 | -- | -------- |:------:|:------:|:------:|:------:|:------:|:------:|
 1|NGC598|23.4663|30.6875|-182.0|104422.0|316.1|21.1
-2|_NGC4631_|190.5262|32.5381|614.0|636.7|23.9|1.6
+2|NGC4631|190.5262|32.5381|614.0|636.7|23.9|1.6
 3|NGC628|24.185|15.7922|657.0|506.6|21.3|1.4
 4|IC1613|16.2221|2.1269|-231.0|429.3|19.6|1.3
 5|NGC4656|190.9775|32.1544|649.0|359.9|17.9|1.2
 6|NGC4395|186.4708|33.545|316.0|311.5|16.7|1.1
 7|NGC3521|166.4542|-0.0322|804.0|305.1|16.5|1.1
 8|NGC4559|188.9921|27.9633|814.0|296.7|16.3|1.1
-9|_NGC925_|36.8083|33.5783|552.0|287.8|16.0|1.1
+9|NGC925|36.8083|33.5783|552.0|287.8|16.0|1.1
 10|NGC4565|189.0829|25.9928|1225.0|256.6|15.1|1.0
 11|NGC3628|170.0613|13.5892|844.0|254.9|15.1|1.0
 12|NGC2903|143.0442|21.5081|557.0|250.4|14.9|1.0
@@ -107,43 +107,33 @@ ID|Name|ra|dec|cz|fHI|dHI|L
 100|NGC4618|190.3867|41.1508|536.0|53.5|6.8|1.0
 101|NGC3239|156.2704|17.1636|754.0|52.5|6.8|1.0
 102|DDO168|198.6192|45.9194|191.0|50.6|6.6|1.0
-103|NGC4565|189.0883|25.9853|1228.0|285.8|16.0|1.1
-104|NGC3628|170.07|13.5911|847.0|218.8|13.9|1.0
-105|NGC925|36.82|33.5792|551.0|195.9|13.2|1.0
-106|NGC5907|228.9671|56.3294|667.0|180.3|12.6|1.0
-107|NGC3198|154.9787|45.55|662.0|145.9|11.4|1.0
-108|NGC5033|198.3646|36.5933|874.0|145.9|11.4|1.0
-109|NGC5194|202.4679|47.1944|463.0|140.6|11.1|1.0
-110|NGC2841|140.5083|50.9778|636.0|124.7|10.5|1.0
-111|UGC9614|224.1992|9.5089|3062.0|103.8|9.6|1.0
-112|UGC385|9.6029|13.4858|11137.0|100.9|9.4|1.0
-113|MCG10-21-006|218.0242|57.9528|1923.0|100.0|9.4|1.0
-114|NGC3718|173.1442|53.0678|991.0|99.1|9.3|1.0
-115|NGC4725|192.6108|25.5006|1207.0|94.6|9.1|1.0
-116|NGC4192|183.4512|14.8994|-137.0|83.2|8.5|1.0
-117|NGC4088|181.3904|50.5394|756.0|75.9|8.2|1.0
-118|NGC3079|150.4938|55.6806|1123.0|72.4|8.0|1.0
-119|NGC4157|182.7704|50.4853|768.0|71.1|7.9|1.0
-120|NGC3448|163.6621|54.3053|1380.0|70.5|7.9|1.0
-121|NGC864|33.8646|6.0017|1561.0|67.3|7.7|1.0
-122|NGC3726|173.3383|47.0289|863.0|67.3|7.7|1.0
-123|NGC772|29.8333|19.0078|2435.0|66.7|7.6|1.0
-124|NGC3938|178.205|44.1214|810.0|61.9|7.4|1.0
-125|NGC1058|40.8767|37.3411|518.0|60.8|7.3|1.0
-126|NGC3992|179.3996|53.3764|1047.0|59.7|7.2|1.0
-127|NGC4789A|193.5225|27.1486|375.0|59.2|7.2|1.0
-128|NGC3319|159.79|41.6872|743.0|57.5|7.1|1.0
-129|NGC3893|177.16|48.7094|969.0|57.5|7.1|1.0
-130|NGC3642|170.5742|59.0742|1586.0|56.0|7.0|1.0
-131|NGC6384|263.1004|7.0606|1665.0|54.0|6.9|1.0
-132|NGC4736|192.7192|41.1192|308.0|51.1|6.7|1.0
-133|IC4182|196.4563|37.6044|321.0|51.1|6.7|1.0
-134|NGC4651|190.9279|16.3931|799.0|50.1|6.6|1.0
-135|NGC4654|190.9871|13.1261|1038.0|50.1|6.6|1.0
-136|MESSIER101|210.8033|54.3506|240.0|636.8|23.9|1.6
-137|MESSIER031|10.6854|41.2692|-296.0|38018.9|189.6|12.6
-138|MESSIER033|23.4617|30.6603|-182.0|12359.5|107.4|7.2
+103|NGC5907|228.9671|56.3294|667.0|180.3|12.6|1.0
+104|NGC3198|154.9787|45.55|662.0|145.9|11.4|1.0
+105|NGC5033|198.3646|36.5933|874.0|145.9|11.4|1.0
+106|NGC2841|140.5083|50.9778|636.0|124.7|10.5|1.0
+107|UGC9614|224.1992|9.5089|3062.0|103.8|9.6|1.0
+108|UGC385|9.6029|13.4858|11137.0|100.9|9.4|1.0
+109|MCG10-21-006|218.0242|57.9528|1923.0|100.0|9.4|1.0
+110|NGC3718|173.1442|53.0678|991.0|99.1|9.3|1.0
+111|NGC4088|181.3904|50.5394|756.0|75.9|8.2|1.0
+112|NGC3079|150.4938|55.6806|1123.0|72.4|8.0|1.0
+113|NGC4157|182.7704|50.4853|768.0|71.1|7.9|1.0
+114|NGC3448|163.6621|54.3053|1380.0|70.5|7.9|1.0
+115|NGC3726|173.3383|47.0289|863.0|67.3|7.7|1.0
+116|NGC3938|178.205|44.1214|810.0|61.9|7.4|1.0
+117|NGC1058|40.8767|37.3411|518.0|60.8|7.3|1.0
+118|NGC3992|179.3996|53.3764|1047.0|59.7|7.2|1.0
+119|NGC3319|159.79|41.6872|743.0|57.5|7.1|1.0
+120|NGC3893|177.16|48.7094|969.0|57.5|7.1|1.0
+121|NGC3642|170.5742|59.0742|1586.0|56.0|7.0|1.0
+122|NGC6384|263.1004|7.0606|1665.0|54.0|6.9|1.0
+123|NGC4736|192.7192|41.1192|308.0|51.1|6.7|1.0
+124|IC4182|196.4563|37.6044|321.0|51.1|6.7|1.0
+125|MESSIER101|210.8033|54.3506|240.0|636.8|23.9|1.6
+126|MESSIER031|10.6854|41.2692|-296.0|38018.9|189.6|12.6
+127|MESSIER033|23.4617|30.6603|-182.0|12359.5|107.4|7.2
+
 
 ### Selection criteria 
 
-We firstly compile a master catalog of HI fluxes, combining the HI catalogs of Local Volume galaxies, including the ALFALFA extended catalog (Hoffman et al. 2019), Karachentsev et al. (2013), and Hyperleda II (Paturel et al. 2003). We select all the galaxies with fHI>50 Jy km/s, corresponding to a predicted RHI>3.3’ according to the HI size-mass relation (Wang et al. 2016, RHI is the radius where NHI = 1.27E20). Unperturbed HI disks should extend to >1.74 RHI at our targeted detection limit of 3.1E18, based on extrapolation of the median HI radial profile of galaxies. Perturbed HI disks and HI in the CGM/IGM can extend much further. We exclude NGC 598/M31/M33 which are too big and in a separate program, and select galaxies with 10° < 𝛿 < 60° and MW |b|>20°, resulting in a main sample of 136 galaxies. We further select the 55 galaxies with fHI>100 Jy km/s as the **high-priority sample**, for they have RHI>9.3’, and the most serious flux-missing problems. We plan to map a box region centered on each galaxy with a width L, where L is the higher between 1° and 8 RHI.
+We firstly compile a master catalog of HI fluxes, combining the HI catalogs of Local Volume galaxies, including the ALFALFA extended catalog (Hoffman et al. 2019), Karachentsev et al. (2013), and Hyperleda II (Paturel et al. 2003). We select all the galaxies with fHI>50 Jy km/s, corresponding to a predicted RHI>3.3’ according to the HI size-mass relation (Wang et al. 2016, RHI is the radius where NHI = 1.27E20). Unperturbed HI disks should extend to >1.74 RHI at our targeted detection limit of 3.1E18, based on extrapolation of the median HI radial profile of galaxies. Perturbed HI disks and HI in the CGM/IGM can extend much further. We exclude NGC 598/M31/M33 which are too big and in a separate program, and select galaxies with 10° < 𝛿 < 60° and MW |b|>20°, resulting in a main sample of 124 galaxies. We further select the 55 galaxies with fHI>100 Jy km/s as the **high-priority sample**, for they have RHI>9.3’, and the most serious flux-missing problems. We plan to map a box region centered on each galaxy with a width L, where L is the higher between 1° and 8 RHI.
