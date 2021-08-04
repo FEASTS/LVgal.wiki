@@ -1,3 +1,3 @@
 Coma
 
-NGC4636 group (in synergy with FAST)
+NGC4636 group (in synergy with ASKAP)
