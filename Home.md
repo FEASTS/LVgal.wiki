@@ -23,6 +23,6 @@ The next step is to map with 5 drift-scan depth:
 * A rectangular region of the Coma cluster extended from center to 5r200, and the N4636 group falling into the Virgo cluster.
 
 The first-stage goal is to map with 5 drift-scan depth:
-* [a flux-complete sample](https://github.com/FEASTS/space/wiki/Sample) of 136 galaxies whose HI disks can be resolved by FAST.
+* [a flux-complete sample](https://github.com/FEASTS/space/wiki/Sample) of 124 galaxies whose HI disks can be resolved by FAST.
 * nearby land-scape environmental structures including and surrounding Coma and Virgo clusters.
 * other interesting sources proposed by team members.
