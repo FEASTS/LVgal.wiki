@@ -1,20 +1,20 @@
 Note: 
 * The M31 & M33 group is the target of another FAST key program (>300 hours, PI: Jie Wang), so not included in this program (though they are listed at the end of this table).
-* :green_hearts: mark the targets with observation completed to some extent
+* :green_heart: mark the targets with observation completed to some extent
 
 
 ID|Name|ra|dec|cz|fHI|dHI|L
 | -- | -------- |:------:|:------:|:------:|:------:|:------:|:------:|
 ID|Name|ra|dec|cz|fHI|dHI|L
 1|NGC598|23.4663|30.6875|-182.0|104422.0|316.1|21.1
-2 :green_hearts:|NGC4631|190.5262|32.5381|614.0|636.7|23.9|1.6
+2 💚 :|NGC4631|190.5262|32.5381|614.0|636.7|23.9|1.6
 3|NGC628|24.185|15.7922|657.0|506.6|21.3|1.4
 4|IC1613|16.2221|2.1269|-231.0|429.3|19.6|1.3
 5|NGC4656|190.9775|32.1544|649.0|359.9|17.9|1.2
 6|NGC4395|186.4708|33.545|316.0|311.5|16.7|1.1
 7|NGC3521|166.4542|-0.0322|804.0|305.1|16.5|1.1
 8|NGC4559|188.9921|27.9633|814.0|296.7|16.3|1.1
-9 :green_hearts:|NGC925|36.8083|33.5783|552.0|287.8|16.0|1.1
+9 💚 :|NGC925|36.8083|33.5783|552.0|287.8|16.0|1.1
 10|NGC4565|189.0829|25.9928|1225.0|256.6|15.1|1.0
 11|NGC3628|170.0613|13.5892|844.0|254.9|15.1|1.0
 12|NGC2903|143.0442|21.5081|557.0|250.4|14.9|1.0
