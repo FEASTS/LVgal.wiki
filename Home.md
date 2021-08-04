@@ -24,5 +24,5 @@ The next step is to map with 5 drift-scan depth:
 
 The first-stage goal is to map with 5 drift-scan depth:
 * [A flux-complete sample](https://github.com/FEASTS/space/wiki/Sample-I:-flux-limited) of 118 galaxies whose HI disks can be resolved by FAST.
-* [Clusters and groups] (https://github.com/FEASTS/space/wiki/Sample-III:clusters-and-groups),the nearby land-scape environmental structures including and surrounding Coma and Virgo clusters.
+* [Clusters and groups] (https://github.com/FEASTS/space/wiki/Sample-III:groups-and-clusters),the nearby land-scape environmental structures including and surrounding Coma and Virgo clusters.
 * [Supplementary sample](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary) of other interesting sources proposed by team members.
