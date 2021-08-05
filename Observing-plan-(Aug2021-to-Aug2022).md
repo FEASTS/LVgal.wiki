@@ -17,4 +17,4 @@ opid| Galaxy |  Expected | Related project|  Feature of the target
 9| N4725 |         |   | Only one arm; interacting N4725/4747 group (Lee-Waddell+16)
 10| N5907 |         | 6 | Edge-on, strong tidal loops in the optical, warped HI disk showing sign of interaction with small companion
 11| N660  |         |   | polar-ring
-12｜      ｜         |   |
+12|       |         |   |
