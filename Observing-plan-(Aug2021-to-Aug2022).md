@@ -1,4 +1,5 @@
 Note: 
+* The plan is tentative and will/can be adjusted
 * Related project id refers to [existing science projects](https://github.com/FEASTS/space/wiki/Existing-science-projects)
 * From [Sample I](https://github.com/FEASTS/space/wiki/Sample-I:flux-limited) if not specified.
 * Blank == not determined/claimed yet.
