@@ -8,10 +8,13 @@ Note:
 ### TWG2: interferometric HI data
 > Guilin Liu, Yong Shi, Hongxin Zhang
 
-### TWG3: multi-wavelength support
-> Luis Ho, Zhiyuan Li, Li Shao, Ran Wang,
+### TWG3: advanced data products
+> Hangyuan Li, Se-Heon Oh
 
-### TWG4: theoretical support
+### TWG4: multi-wavelength support
+> Luis Ho, Zhiyuan Li, Zezhong Liang, Li Shao, Ran Wang,
+
+### TWG5: theoretical support
 > Kohei Inayoshi 
 
 
