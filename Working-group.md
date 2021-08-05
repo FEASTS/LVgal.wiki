@@ -2,7 +2,7 @@ Note:
 * TWG: technique working group
 
 
-### TWG1: data observation & processing
+### TWG1: FAST HI data observation & processing
 > Yingjie Jing, Ziming Liu, Lister Staveley-Smith, Jie Wang, Jing Wang, Dong Yang, Pei Zuo,
 
 ### TWG2: interferometric HI data
