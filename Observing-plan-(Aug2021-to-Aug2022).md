@@ -6,9 +6,9 @@ Note:
 
 opid| Galaxy |  Expected | Related project|  Feature of the target
 | -- | -- |:--------:|------|:------:|
-1| N7331 | Aug2021 | 4 | relatively isolated and mildly inclined; with an inner HI/CO/Halpha bright ring
-2| N2903 |         | 4 | relatively isolated and mildly inclined; barred, concentration of CO and HCN in the center
-3| N2841 |         | 4 | relatively isolated and mildly inclined; unbarred, flocculent, HI hole in the center
+1| N7331 | Aug2021 | 4,5 | relatively isolated and mildly inclined; with an inner HI/CO/Halpha bright ring
+2| N2903 |         | 4,5 | relatively isolated and mildly inclined; barred, concentration of CO and HCN in the center
+3| N2841 |         | 4,5 | relatively isolated and mildly inclined; unbarred, flocculent, HI hole in the center
 4| N4532 |         | 1 | ([Sample-III](https://github.com/FEASTS/space/wiki/Sample-III:groups-and-clusters)) interacting system with a several 100-kpc HI tail, near N4636 group but not covered by the 2020 observation. In synergy with WALLABY
 5| N5775 |         | 6 | interacting with N5774, Virgo sat, edge-on, CGM detected in radio and X-ray
 6| N891  |         | 6  | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
