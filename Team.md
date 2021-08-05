@@ -3,7 +3,7 @@ Contacts:
 * **Jing Wang** (co-PI, KIAA, jwang_astro[at]pku.edu.cn)
 
 Current member list:
-> Note: _italic fonts_ mark PhD students.
+> Note: 🐰 - PhD students.
 
 * Hong Guo (SHAO)
 * Luis Ho (KIAA)
@@ -11,11 +11,11 @@ Current member list:
 * Yingjie Jing (NAOC)
 * Xu Kong (USTC)
 * Cheng Li (THU)
-* _Fujia Li_ (USTC)
-* _Hangyuan Li_ (PKU/KIAA)
+* 🐰 Fujia Li (USTC)
+* 🐰 Hangyuan Li (PKU/KIAA)
 * Zhiyuan Li (NJU)
-* _Zezhong Liang_ (PKU/KIAA)
-* _Ziming Liu_ (NAOC)
+* 🐰 Zezhong Liang (PKU/KIAA)
+* 🐰 Ziming Liu (NAOC)
 * Guilin Liu (USTC)
 * Li Shao (NAOC)
 * Yong Shi (NJU)
@@ -23,6 +23,6 @@ Current member list:
 * Jie Wang (NAOC)
 * Jing Wang (KIAA)
 * Ran Wang (KIAA)
-* _Dong Yang_ (PKU/KIAA)
+* 🐰 Dong Yang (PKU/KIAA)
 * Hongxin Zhang (USTC)
 * Pei Zuo (KIAA/UWA)
