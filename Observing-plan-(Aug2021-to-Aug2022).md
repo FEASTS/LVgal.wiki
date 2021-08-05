@@ -8,10 +8,10 @@ opid| Galaxy |  Expected | Related project|  Feature of the target
 1| N7331 | Aug2021 | 4 | relatively isolated and mildly inclined; with an inner HI/CO/Halpha bright ring
 2| N2903 |         | 4 | relatively isolated and mildly inclined; barred, concentration of CO and HCN in the center
 3| N2841 |         | 4 | relatively isolated and mildly inclined; unbarred, flocculent, HI hole in the center
-4| N4532 |         | 1 | interacting system with a several 100-kpc HI tail, near N4636 group ([Sample-III](https://github.com/FEASTS/space/wiki/Sample-III:groups-and-clusters)) but not covered by the 2020 observation. In synergy with WALLABY
+4| N4532 |         | 1 | ([Sample-III](https://github.com/FEASTS/space/wiki/Sample-III:groups-and-clusters)) interacting system with a several 100-kpc HI tail, near N4636 group but not covered by the 2020 observation. In synergy with WALLABY
 5| N5775 |         |   | interacting with N5774, Virgo sat, edge-on, CGM detected in radio and X-ray
-6| N891  |         |   | edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
-7| N4565 |         |   | edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
+6| N891  |         |   | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
+7| N4565 |         |   | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
 8| N3169 |         |   | interacting, N3169/3166/3165 (Sextans group) (Lee-Waddell+12)
 9| N4725 |         |   | Only one arm; interacting N4725/4747 group (Lee-Waddell+16)
 10| N5907 |         |   | Edge-on, strong tidal loops in the optical, warped HI disk showing sign of interaction with small companion
