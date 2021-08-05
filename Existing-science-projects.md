@@ -1,6 +1,7 @@
 Note:
-*  💚 -on-going,  💙 -waiting for data, 💛 -suspended, ❤️ -completed
-* 🐰 -Phd students
+>  💚 -on-going,  💙 -waiting for data, 💛 -suspended, ❤️ -completed
+
+> 🐰 -Phd students
 
 
 ID | project name | targets | conductor| supporter
