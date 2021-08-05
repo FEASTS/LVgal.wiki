@@ -3,5 +3,7 @@
 
 * NGC4636 group
 > in synergy with ASKAP.
-> We further obtain targeted ALMA, fully covered DECam H-alpha images for this field.
+
+> We further obtain targeted ALMA images, and fully covered DECam H-alpha images for this field.
+
 ![](https://github.com/FEASTS/space/blob/main/image/N4636.png)
