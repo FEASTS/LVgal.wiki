@@ -1,4 +1,7 @@
-Note: blank means not determined/claimed yet.
+Note: 
+* related project id refers to [existing science projects](https://github.com/FEASTS/space/wiki/Existing-science-projects)
+* blank means not determined/claimed yet.
+
 
 opid| Galaxy |  Expected | Related project|  Feature of the target
 | -- | -- |:--------:|------|:------:|
