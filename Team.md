@@ -1,6 +1,3 @@
-We welcome interested colleagues to join us and bring expertise.
-We encourage PhD students to work on selected or individual galaxies as part of their thesis.
-
 Contacts:
 * **Jie Wang** (co-PI, NAOC, jie.wang[at]nao.cas.cn)
 * **Jing Wang** (co-PI, KIAA, jwang_astro[at]pku.edu.cn)
