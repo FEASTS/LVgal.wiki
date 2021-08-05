@@ -13,4 +13,4 @@ ID | project name | targets | conductor| supporter
 4 💙 | Revised SFR-HI relation in HI-dominated galactic outskirts | N925, N7731, N2841, N2903, etc | 🐰Zezhong Liang | Hangyuan Li, Jing Wang
 5 💙 | The radial inflow of HI driven by planar and ex-planar causes |  N925, N7731, N2841, N2903, etc | 🐰Hangyuan Li | Zezhong Liang, Jing Wang
 6 💙 | The survival of HI in the CGM | N5775, N891, N4565, N5907 | 🐻Meicun Hou | Jing Wang
-7 💙 | A FAST+AKSAP study of the extraordinary HI tail in the N4523 group | 🐰/🐻 of Lister Staveley-Smith | Lister Staveley-Smith
+7 💙 | A FAST+AKSAP study of the extraordinary HI tail in the N4532 group | N4532 | 🐰/🐻 of Lister Staveley-Smith | Lister Staveley-Smith
