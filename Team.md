@@ -3,12 +3,13 @@ Contacts:
 * **Jing Wang** (co-PI, KIAA, jwang_astro[at]pku.edu.cn)
 
 Current member list:
-> Note: 🐰 - PhD students.
+> Note: 🐰 - PhD students, 🐻 - postdoc
 
 * Hong Guo (SHAO)
 * Luis Ho (KIAA)
+* 🐻 Meicun Hou (KIAA)
 * Kohei Inayoshi (KIAA)
-* Yingjie Jing (NAOC)
+* 🐻 Yingjie Jing (NAOC)
 * Xu Kong (USTC)
 * Cheng Li (THU)
 * 🐰 Fujia Li (USTC)
@@ -25,4 +26,4 @@ Current member list:
 * Ran Wang (KIAA)
 * 🐰 Dong Yang (PKU/KIAA)
 * Hongxin Zhang (USTC)
-* Pei Zuo (KIAA/UWA)
+* 🐻 Pei Zuo (KIAA/UWA)
