@@ -1,7 +1,7 @@
 Note: blank means not determined/claimed yet.
 
 opid| Galaxy |  Expected | Related project|  Feature of the target
-| -- |:--------:|------|:------:|
+| -- | -- |:--------:|------|:------:|
 1| N7331 | Aug2021 | 4 | relatively isolated and mildly inclined; with an inner HI/CO/Halpha bright ring
 2| N2903 |         | 4 | relatively isolated and mildly inclined; barred, concentration of CO and HCN in the center
 3| N2841 |         | 4 | relatively isolated and mildly inclined; unbarred, flocculent, HI hole in the center
