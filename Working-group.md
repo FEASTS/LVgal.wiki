@@ -8,7 +8,7 @@ Note:
 ### TWG2: interferometric HI data
 > Guilin Liu, Yong Shi, Hongxin Zhang
 
-### TWG3: advanced data products
+### TWG3: advanced HI data products
 > Hangyuan Li, Se-Heon Oh
 
 ### TWG4: multi-wavelength support
