@@ -19,6 +19,7 @@ Current member list:
 * 🐰 Zezhong Liang (PKU/KIAA)
 * 🐰 Ziming Liu (NAOC)
 * Guilin Liu (USTC)
+* Se-Heon Oh (Sejiong Uni)
 * Li Shao (NAOC)
 * Yong Shi (NJU)
 * Lister Staveley-Smith (UWA)
