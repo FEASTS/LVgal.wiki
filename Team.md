@@ -3,8 +3,9 @@ Contacts:
 * **Jing Wang** (co-PI, KIAA, jwang_astro[at]pku.edu.cn)
 
 Current member list:
-> Note: 🐰 - PhD students, 🐻 - postdoc
+> Note: 🐰 - PhD students, 🐻 - junior postdoc
 
+* Bi-Qing For (UWA)
 * Hong Guo (SHAO)
 * Luis Ho (KIAA)
 * 🐻 Meicun Hou (KIAA)
