@@ -14,8 +14,8 @@ opid| Galaxy |  Expected | Related project|  Feature of the target
 5| N5775 |  Apr   | 6 | interacting with N5774, Virgo sat, edge-on, CGM detected in radio and X-ray
 6| N891  |         | 6  | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
 7| N4565 | Feb/Mar/Apr  | 6  | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
-8| N3169 |    Feb  |   | interacting, N3169/3166/3165 (Sextans group) (Lee-Waddell+12)
-9| N4725 |   Mar   |   | Only one arm; interacting N4725/4747 group (Lee-Waddell+16)
+8| N3169 |    Feb  | 7  | interacting, N3169/3166/3165 (Sextans group) (Lee-Waddell+12)
+9| N4725 |   Mar   | 7  | Only one arm; interacting N4725/4747 group (Lee-Waddell+16)
 10| N5907 |  Apr/May     | 6 | Edge-on, strong tidal loops in the optical, warped HI disk showing sign of interaction with small companion
 11| N660  |  Oct/Sep    |   | polar-ring
 12|       |         |   |
