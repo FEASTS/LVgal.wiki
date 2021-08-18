@@ -9,7 +9,7 @@ ID | project name | targets | conductor| supporter
 | -- |:--------:|------|:------:|:------:|
 1 💚 | HI-rich galaxies in the N4636 group | N4636 group | 🐻Pei Zuo | Jing Wang, Dong Yang
 2 💚 | HI-rich galaxies in the Coma cluster | Coma | 🐰Dong Yang| Jing Wang, Pei Zuo
-3 💚 | The evolution of galaxies with tidal redistribution of HI  |N4631 | 🐰Fujia Li | Xu Kong, Jie Wang, Jing Wang 
+3 💚 | The tidal stripping stage of the N4631 group  |N4631 | 🐰Fujia Li | Xu Kong, Jie Wang, Jing Wang 
 4 💙 | Revised SFR-HI relation in HI-dominated galactic outskirts | N925, N7731, N2841, N2903, etc | 🐰Zezhong Liang | Hangyuan Li, Jing Wang
 5 💙 | The radial inflow of HI driven by planar and ex-planar causes |  N925, N7731, N2841, N2903, etc | 🐰Hangyuan Li | Zezhong Liang, Jing Wang
 6 💙 | The survival of HI in the CGM | N5775, N891, N4565, N5907 | 🐻Meicun Hou | Jing Wang
