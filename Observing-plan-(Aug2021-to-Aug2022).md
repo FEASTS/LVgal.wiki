@@ -8,7 +8,7 @@ Note:
 opid| Galaxy |  Expected | central ra&dec, length | Related project|  Feature of the target
 | -- | -- |:--------:|------|------|:------:|
 1| N7331 | Aug  |339.2658,34.4119,1 |4,5 | relatively isolated and mildly inclined; with an inner HI/CO/Halpha bright ring
-2 | N925  | Oct/Sep     |4,5 |   | one of the targets in the experimental survey of 2020, re-observe to achieve better quality
+2 | N925  | Oct/Sep     |  | 4,5  | one of the targets in the experimental survey of 2020, re-observe to achieve better quality
 0 | N660  |  Oct/Sep    | |   | polar-ring
 0 | N2903 | Jan    |  |4,5 | relatively isolated and mildly inclined; barred, concentration of CO and HCN in the center
 0 | N2841 |  Jan    |  | 4,5 | relatively isolated and mildly inclined; unbarred, flocculent, HI hole in the center
