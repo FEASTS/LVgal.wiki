@@ -8,15 +8,15 @@ Note:
 opid| Galaxy |  Expected | central ra&dec, length | Related project|  Feature of the target
 | -- | -- |:--------:|------|------|:------:|
 1| N7331 | Aug  |339.2658,34.4119,1 |4,5 | relatively isolated and mildly inclined; with an inner HI/CO/Halpha bright ring
- | N925  | Oct/Sep     |4,5 |   | one of the targets in the experimental survey of 2020, re-observe to achieve better quality
- | N660  |  Oct/Sep    | |   | polar-ring
- | N2903 | Jan    |  |4,5 | relatively isolated and mildly inclined; barred, concentration of CO and HCN in the center
- | N2841 |  Jan    |  | 4,5 | relatively isolated and mildly inclined; unbarred, flocculent, HI hole in the center
- | N4532 |  Feb    |   | 7 | ([Sample-III](https://github.com/FEASTS/space/wiki/Sample-III:groups-and-clusters)) interacting system with a several 100-kpc HI tail, near N4636 group but not covered by the 2020 observation. In synergy with WALLABY
- | N3169 |    Feb  |   | 8  | interacting, N3169/3166/3165 (Sextans group) (Lee-Waddell+12)
- | N4725 |   Mar   |   | 8  | Only one arm; interacting N4725/4747 group (Lee-Waddell+16)
- | N5775 |  Apr   |   | 6 | interacting with N5774, Virgo sat, edge-on, CGM detected in radio and X-ray
- | N891  |        |  | 6  | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
- | N4565 | Feb/Mar/Apr  |  | 6  | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
- | N5907 |  Apr/May     |  |6 | Edge-on, strong tidal loops in the optical, warped HI disk showing sign of interaction with small companion
- |       |         |   | |
+2 | N925  | Oct/Sep     |4,5 |   | one of the targets in the experimental survey of 2020, re-observe to achieve better quality
+- | N660  |  Oct/Sep    | |   | polar-ring
+- | N2903 | Jan    |  |4,5 | relatively isolated and mildly inclined; barred, concentration of CO and HCN in the center
+- | N2841 |  Jan    |  | 4,5 | relatively isolated and mildly inclined; unbarred, flocculent, HI hole in the center
+- | N4532 |  Feb    |   | 7 | ([Sample-III](https://github.com/FEASTS/space/wiki/Sample-III:groups-and-clusters)) interacting system with a several 100-kpc HI tail, near N4636 group but not covered by the 2020 observation. In synergy with WALLABY
+- | N3169 |    Feb  |   | 8  | interacting, N3169/3166/3165 (Sextans group) (Lee-Waddell+12)
+- | N4725 |   Mar   |   | 8  | Only one arm; interacting N4725/4747 group (Lee-Waddell+16)
+- | N5775 |  Apr   |   | 6 | interacting with N5774, Virgo sat, edge-on, CGM detected in radio and X-ray
+- | N891  |        |  | 6  | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
+- | N4565 | Feb/Mar/Apr  |  | 6  | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
+- | N5907 |  Apr/May     |  |6 | Edge-on, strong tidal loops in the optical, warped HI disk showing sign of interaction with small companion
+- |       |         |   | |
