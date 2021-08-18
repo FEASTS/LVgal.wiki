@@ -5,6 +5,7 @@ Contacts:
 Current member list:
 > Note: 🐰 - PhD students, 🐻 - junior postdoc
 
+* 🐰 Huilin Chen (PKU/KIAA)
 * Bi-Qing For (UWA)
 * Hong Guo (SHAO)
 * Luis Ho (KIAA)
