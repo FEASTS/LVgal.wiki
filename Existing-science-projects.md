@@ -15,5 +15,5 @@ ID | project name | targets | conductor| supporter
 6 💙 | The survival of HI in the CGM | N5775, N891, N4565, N5907 | 🐻Meicun Hou | Jing Wang
 7 💙 | A FAST+AKSAP study of the extraordinary HI tail in the N4532 group | N4532 | 🐰/🐻 of Lister Staveley-Smith | Lister Staveley-Smith
 8 💙 | The fate of HI tidal structures and the evolution of member galaxies | N3169, N4725 | 🐰 Huilin Chen | Karren Lee-Waddell, Jing Wang
-9 💙 | The distribution of H-alpha (SINGG) and HI in galaxies | N3521, N4517, N1055, N2967, 091-044 (UGC9299) | Ivy Wong | Ivy Wong
+9 💙 | The distribution of H-alpha (SINGG) and HI in galaxies | N3521, N4517, N1055, N2967, 091-044 (UGC9299) | Ivy Wong | Gerhardt Meurer
 
