@@ -21,6 +21,7 @@
 * 🐰 Zezhong Liang (PKU/KIAA)
 * 🐰 Ziming Liu (NAOC)
 * Guilin Liu (USTC)
+* Gerhardt Meurer (UWA)
 * Se-Heon Oh (Sejiong Uni)
 * Li Shao (NAOC)
 * Yong Shi (NJU)
