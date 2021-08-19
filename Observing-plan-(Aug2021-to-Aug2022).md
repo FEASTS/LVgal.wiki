@@ -19,4 +19,9 @@ opid| Galaxy |  Expected | central ra&dec, length | Related project|  Feature of
 0 | N891  |        |  | 6  | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
 0 | N4565 | Feb/Mar/Apr  |  | 6  | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
 0 | N5907 |  Apr/May     |  |6 | Edge-on, strong tidal loops in the optical, warped HI disk showing sign of interaction with small companion
-0 |       |         |   | |
+0 | N3521 |         |   | 9  | Among SINGG-DR2 (H-alpha images)
+0 | N4517 |         |   | 9  | Among SINGG-DR2 (H-alpha images)
+0 | N1055 |         |   | 9  | Among SINGG-DR2 (H-alpha images)
+0 | N2967 |         |   | 9  | Among SINGG-DR2 (H-alpha images)
+0 | 091-044 (UGC9299) |         |   | 9  | Among SINGG-DR2 (H-alpha images)
+0 |       |         |   |    |
