@@ -3,7 +3,7 @@ Note:
 * 💚  mark the targets with observation completed to some extent
 * 🖤  mark the 3 targets (M31, M33, N598) excluded due to large size and inclusion in other programs.
 
-ID|Name|ra|dec|cz|fHI|dHI|L| HI interferometry data | IFU/CO/HCN images
+ID|Name|ra|dec|cz|fHI|dHI|L| HI interferometry data | IFU/CO/HCN/H-alpha images
 | -- | -------- |:------:|:------:|:------:|:------:|:------:|:------:|:------:|:---:|
  |   |   | deg   | deg   | km/s | Jy km/s| arcmin| deg |  |
 1|🖤 NGC598|23.4663|30.6875|-182.0|104422.0|316.1|21.1 | |
