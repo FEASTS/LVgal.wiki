@@ -19,9 +19,9 @@ opid| Galaxy |  Expected | central ra&dec, length | Related project|  Feature of
 0 | N891  |        |  | 6  | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
 0 | N4565 | Feb/Mar/Apr  |  | 6  | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
 0 | N5907 |  Apr/May     |  |6 | Edge-on, strong tidal loops in the optical, warped HI disk showing sign of interaction with small companion
-0 | N3521 |         |166.4542,-0.0322,1 | 9  | Among SINGG-DR2 (H-alpha images)
-0 | N4517 |         |188.1863,0.1133,1 | 9  | Among SINGG-DR2 (H-alpha images)
-0 | N1055 |         |40.4404,0.4478,1  | 9  | Among SINGG-DR2 (H-alpha images)
-0 | N2967 |         |145.5133,0.3381,1 | 9  | Among SINGG-DR2 (H-alpha images)
-0 | 091-044 (UGC9299) |  |217.3971,-0.0181,1   | 9  | Among SINGG-DR2 (H-alpha images)
+0 | N3521 |   Feb/May    |166.4542,-0.0322,1 | 9  | Among SINGG-DR2 (H-alpha images)
+0 | N4517 |  Mar    |188.1863,0.1133,1 | 9  | Among SINGG-DR2 (H-alpha images)
+0 | N1055 | Oct    |40.4404,0.4478,1  | 9  | Among SINGG-DR2 (H-alpha images)
+0 | N2967 | Jan/Feb   |145.5133,0.3381,1 | 9  | Among SINGG-DR2 (H-alpha images)
+0 | 091-044 (UGC9299) | Apr |217.3971,-0.0181,1   | 9  | Among SINGG-DR2 (H-alpha images)
 0 |       |         |   |    |
