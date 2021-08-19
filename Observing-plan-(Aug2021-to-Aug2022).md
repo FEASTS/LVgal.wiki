@@ -22,6 +22,6 @@ opid| Galaxy |  Expected | central ra&dec, length | Related project|  Feature of
 0 | N5775 |  Apr   |   | 6 | interacting with N5774, Virgo sat, edge-on, CGM detected in radio and X-ray
 0 | N891  |        |  | 6  | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
 0 | N4565 | Feb/Mar/Apr  |  | 6  | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
+0 | N3521 |   Feb/Mar    |166.4542,-0.0322,1 | 9  | Among SINGG-DR2 (H-alpha images)
 0 | N5907 |  Apr/May     |  |6 | Edge-on, strong tidal loops in the optical, warped HI disk showing sign of interaction with small companion
-0 | N3521 |   Feb/May    |166.4542,-0.0322,1 | 9  | Among SINGG-DR2 (H-alpha images)
 0 |       |         |   |    |
