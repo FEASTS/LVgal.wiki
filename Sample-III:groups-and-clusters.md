@@ -1,9 +1,3 @@
-* Coma
-
-The FAST footprint:
-
-<img src="https://github.com/FEASTS/space/blob/main/image/Coma.png" width="50%">
-
 * NGC4636 group
 > in synergy with ASKAP.
 
@@ -14,3 +8,10 @@ The footprints of multi-wavelength observations conducted for this field in our 
 
 The ASKAP and FAST HI images:
 ![](https://github.com/FEASTS/space/blob/main/image/NGC4636_ASKAP_FAST.png)
+
+
+* Coma
+
+The FAST footprint:
+
+<img src="https://github.com/FEASTS/space/blob/main/image/Coma.png" width="50%">
