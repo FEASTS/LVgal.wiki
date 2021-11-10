@@ -1,6 +1,7 @@
 * Coma
 
 The FAST footprint:
+
 <img src="https://github.com/FEASTS/space/blob/main/image/Coma.png" width="50%">
 
 * NGC4636 group
