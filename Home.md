@@ -24,7 +24,6 @@ During the preparation of this program (winter of 2020), the survey has conducte
 
 The next step is to map with 5 drift-scan depth:
 * 10-20 well-resolved nearby galaxies, which have characteristic RHI>3FWHM the PSF of FAST, or have signature of extended but unconfirmed HI in the literature. All these galaxies have existing interferometric HI images.
-* A rectangular region of the Coma cluster extended from center to 5r200, and the N4636 group falling into the Virgo cluster.
 
 The first-stage goal is to map with 5 drift-scan depth:
 * [A flux-complete sample](https://github.com/FEASTS/space/wiki/Sample-I:flux-limited) of 118 galaxies whose HI disks can be resolved by FAST.
