@@ -1,6 +1,10 @@
 Welcome to the FEASTS wiki!
 
-**FEASTS** (FAST Extended-Atlas-of-Selected-Targets Survey) is an image survey of extended HI in/surrounding galaxies in the Local Volume. It takes advantage of the high sensitivity and low side-lobe of [FAST](https://fast.bao.ac.cn/) (Five-hundred-meter Aperture Spherical radio Telescope) in China, and aims to map the extended and low-surface density galactic and CGM HI, which is typically missed in interferometric observations. The major science goals include but are not limited to the following:
+**FEASTS** (FAST Extended-Atlas-of-Selected-Targets Survey) is a long-term image survey of extended HI in/surrounding galaxies in the Local Volume. It takes advantage of the high sensitivity and low side-lobe of [FAST](https://fast.bao.ac.cn/) (Five-hundred-meter Aperture Spherical radio Telescope) in China, and aims to map the extended and low-surface density HI, which is typically missed in interferometric observations.
+
+
+This program, **FEASTS-LVgal** studies the evolution of Local Volume galaxies with grand HI disks. Its sister program [FEASTS-env](https://github.com/FEASTS/env/wiki) studies the evolution of galaxies in groups and clusters.
+ The major science goals of **FEASTS-LVgal** include but are not limited to the following:
 
 * A bench mark sample for studying the Local Volume galaxies. 
 * Modification to the star formation law and star formation theories.
