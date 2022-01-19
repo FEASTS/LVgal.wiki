@@ -17,9 +17,9 @@ opid| Galaxy |  Expected | central ra&dec, length | Related project|  Feature of
 8 | N4532 |  Feb    |   | 3 | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) interacting system with a several 100-kpc HI tail, near N4636 group but not covered by the 2020 observation. In synergy with WALLABY
 9 | N3169 |    Feb  |   | 4  | interacting, N3169/3166/3165 (Sextans group) (Lee-Waddell+12)
 10 | N4631 | Mar     |   | 2  | interacting, bright X-ray and radio halo. The Whale galaxy. Re-observe to get better data.
-11 | N3521 |    Mar  |   | 5  | Among SINGG-DR2 (H-alpha images)
+11 | N3344 |   Mar   |   | 1  | almost perfectly face-on 
 12 | N4725 |   Mar   |   | 4  | Only one arm; interacting N4725/4747 group (Lee-Waddell+16)
-13 | N3344 |   Mar   |   | 1  | almost perfectly face-on 
+13 | N3521 |    Mar  |   | 5  | Among SINGG-DR2 (H-alpha images)
 14 | N4559 | Apr     |   | 1 | M51, relatively face on and tidally interacting
 15 | N5907 |  Apr/May |  | 2 | Edge-on, strong tidal loops in the optical, warped HI disk showing sign of interaction with small companion
 0 |       |         |   |    |
