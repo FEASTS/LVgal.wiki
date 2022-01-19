@@ -18,9 +18,7 @@ opid| Galaxy |  Expected | central ra&dec, length | Related project|  Feature of
 9 | N3169 |    Feb  |   | 4  | interacting, N3169/3166/3165 (Sextans group) (Lee-Waddell+12)
 10 | N4631 | Mar     |   | 2  | interacting, bright X-ray and radio halo. The Whale galaxy. Re-observe to get better data.
 11 | N4725 |   Mar   |   | 4  | Only one arm; interacting N4725/4747 group (Lee-Waddell+16)
-12 | N4517 |  Mar    |188.1863,0.1133,1 | 5  | Among SINGG-DR2 (H-alpha images)
-13 | N5775 |  Apr   |   | 2 | interacting with N5774, Virgo sat, edge-on, CGM detected in radio and X-ray
-14 | N4565 | Feb/Mar/Apr  |  | 2  | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
-15 | N3521 |   Feb/Mar    |166.4542,-0.0322,1 | 5  | Among SINGG-DR2 (H-alpha images)
-16 | N5907 |  Apr/May     |  | 2 | Edge-on, strong tidal loops in the optical, warped HI disk showing sign of interaction with small companion
+12 | N4565 | Feb/Mar/Apr  |  | 2  | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
+13 | N3521 |   Feb/Mar    |166.4542,-0.0322,1 | 5  | Among SINGG-DR2 (H-alpha images)
+14 | N5907 |  Apr/May     |  | 2 | Edge-on, strong tidal loops in the optical, warped HI disk showing sign of interaction with small companion
 0 |       |         |   |    |
