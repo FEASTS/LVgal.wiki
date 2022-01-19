@@ -16,6 +16,7 @@ opid| Galaxy |  Expected | central ra&dec, length | Related project|  Feature of
 0 | N2841 |  Jan    |  | 4,5 | relatively isolated and mildly inclined; unbarred, flocculent, HI hole in the center
 0 | N4532 |  Feb    |   | 7 | ([Sample-III](https://github.com/FEASTS/space/wiki/Sample-III:groups-and-clusters)) interacting system with a several 100-kpc HI tail, near N4636 group but not covered by the 2020 observation. In synergy with WALLABY
 0 | N3169 |    Feb  |   | 8  | interacting, N3169/3166/3165 (Sextans group) (Lee-Waddell+12)
+0 | N4631 | Mar     |   | 0  | interacting. The Whale galaxy. Re-observe to get better data.
 0 | N4725 |   Mar   |   | 8  | Only one arm; interacting N4725/4747 group (Lee-Waddell+16)
 0 | N4517 |  Mar    |188.1863,0.1133,1 | 9  | Among SINGG-DR2 (H-alpha images)
 0 | N5775 |  Apr   |   | 6 | interacting with N5774, Virgo sat, edge-on, CGM detected in radio and X-ray
