@@ -9,7 +9,7 @@ opid| Galaxy |  Expected | central ra&dec, length | Related project|  Feature of
 | -- | -- |:--------:|------|------|:------:|
 1| N7331 | Aug  |339.2658,34.4119,1 | 1 | relatively isolated and mildly inclined; with an inner HI/CO/Halpha bright ring
 2 | N925  | Oct/Sep     |  | 1  | one of the targets in the experimental survey of 2020, re-observe to achieve better quality
-3 | N660  |  Oct/Sep    | |   | polar-ring
+3 | N660  |  Oct/Sep    | |  2 | polar-ring
 4 | N1055 | Oct    |40.4404,0.4478,1  | 5  | Among SINGG-DR2 (H-alpha images)
 5 | N891  |  Oct/Nov/Dec |  | 2  | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
 6 | N2903 | Jan    |  | 1 | relatively isolated and mildly inclined; barred, concentration of CO and HCN in the center
