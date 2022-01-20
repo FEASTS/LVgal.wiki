@@ -14,10 +14,10 @@ opid| Galaxy |  Expected | central ra&dec, length | Related project|  Feature of
 5 | N2903 | Jan    |  | 1 | i~65 deg, relatively isolated and mildly inclined; barred, concentration of CO and HCN in the center
 6 | N2841 |  Jan    |  | 1 | i~74 deg, relatively isolated; unbarred, flocculent, HI hole in the center
 7 | N4532 |  Feb    |   | 3 | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) interacting system with a several 100-kpc HI tail, near N4636 group but not covered by the 2020 observation. In synergy with WALLABY
-8 | N3169 |    Feb  |   | 4  | interacting, N3169/3166/3165 (Sextans group) (Lee-Waddell+12)
-9 | N4631 | Mar     |   | 2  | interacting, bright X-ray and radio halo. The Whale galaxy. Re-observe to get better data.
+8 | N3169/65 |    Feb  |   | 4  | interacting, N3169/3166/3165 (Sextans group) (Lee-Waddell+12)
+9 | N4631/56 | Mar     |   | 2  | interacting, bright X-ray and radio halo. The Whale galaxy. Re-observe to get better data.
 10 | N3344 |   Mar   |   | 1  | i~0 deg
-11 | N4725 |   Mar   |   | 4  | Only one arm; interacting N4725/4747 group (Lee-Waddell+16)
+11 | N4725/47 |   Mar   |   | 4  | Only one arm; interacting N4725/4747 group (Lee-Waddell+16)
 12 | N3521 |    Mar  |   | 1, 5  | i~73 deg. Among SINGG-DR2 (H-alpha images)
 13 | N5194 |    Mar/Apr  |   | 1,7  | M51a, interacting, extensively studied
 14 | N4826 |  Apr |  | 1 | Evil Eye, as an ET galaxy but a lot of HI.
