@@ -13,7 +13,7 @@ ID | project name | targets | conductor| supporter
 4 💙 | The fate of HI in the coalescent stage of merger | N3169, N4725 | 🐰 Huilin Chen | Karren Lee-Waddell, Jing Wang
 5 💙 | The distribution of H-alpha (SINGG) and HI in galaxies | N3521, N4517, N1055, N2967, 091-044 (UGC9299) | Ivy Wong | Gerhardt Meurer
 6 💙 | Polar ring galaxies | N660, N4632  | 🐰/🐻 Xinkai Chen | Xu Kong, Jing Wang
-7   | Extraplanar HI | N891, N5907, N4517, N5775, N4565 |. | Jing Wang
-
+7 💙 | BATC+FAST study of nearby galaxies | N628, N5194, N5907 |Hu Zou, Zhiming Zhou | Jing Wang
+8   | Extraplanar HI | N891, N5907, N4517, N5775, N4565 |. | Jing Wang
 
 
