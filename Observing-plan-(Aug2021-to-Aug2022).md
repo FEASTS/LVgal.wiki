@@ -21,5 +21,8 @@ opid| Galaxy |  Expected | central ra&dec, length | Related project|  Feature of
 12 | N4725 |   Mar   |   | 4  | Only one arm; interacting N4725/4747 group (Lee-Waddell+16)
 13 | N3521 |    Mar  |   | 5  | Among SINGG-DR2 (H-alpha images)
 14 | N4559 | Apr     |   | 1 | M51, relatively face on and tidally interacting
-15 | N5907 |  Apr/May |  | 2 | Edge-on, strong tidal loops in the optical, warped HI disk showing sign of interaction with small companion
+15 | N4826 |  Apr |  | 1 | Evil Eye, as an ET galaxy but a lot of HI.
+15 | N5055 |  Apr |  | 1 | face on grand design
+16 | N5907 |  Apr/May |  | 2 | Edge-on, strong tidal loops in the optical, warped HI disk showing sign of interaction with small companion
+17 | N628 |  Apr |  | 1 | M87, face on
 0 |       |         |   |    |
