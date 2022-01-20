@@ -8,9 +8,9 @@ Note:
 ID | project name | targets | conductor| supporter
 | -- |:--------:|------|:------:|:------:|
 1 💙 | Revised SFR-HI relation in HI-dominated galactic outskirts | N925, N7731, N2841, N2903, N3344, N4559, etc. | 🐰Zezhong Liang | Hangyuan Li, Jing Wang
-2 💙 | Diffuse HI in the N4631/N4656 group | N4631 |  Jing Wang | Se-Heon Oh
+2 💙 | Diffuse HI in the N4631/N4656 group (early stage of merger) | N4631/56 |  Jing Wang | Se-Heon Oh
 3 💙 | A FAST+AKSAP study of the extraordinary HI tail in the N4532 group | N4532 | 🐰/🐻 of Lister Staveley-Smith | Lister Staveley-Smith
-4 💙 | The fate of HI in the coalescent stage of merger | N3169, N4725 | 🐰 Huilin Chen | Karren Lee-Waddell, Jing Wang
+4 💙 | The fate of HI in the late stage of merger | N3169/65, N4725/44 | 🐰 Huilin Chen | Karren Lee-Waddell, Jing Wang
 5 💙 | The distribution of H-alpha (SINGG) and HI in galaxies | N3521, N4517, N1055, N2967, 091-044 (UGC9299) | Ivy Wong | Gerhardt Meurer
 6 💙 | Polar ring galaxies | N660, N4632  | 🐰/🐻 Xinkai Chen | Xu Kong, Jing Wang
 7 💙 | BATC+FAST study of nearby galaxies | N628, N5194, N5907 |Hu Zou, Zhiming Zhou | Jing Wang
