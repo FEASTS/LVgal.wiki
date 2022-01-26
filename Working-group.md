@@ -9,7 +9,7 @@ Note:
 > Guilin Liu, Yong Shi, Hongxin Zhang
 
 ### TWG3: advanced HI data products
-> Hangyuan Li, Se-Heon Oh
+> Se-Heon Oh
 
 ### TWG4: multi-wavelength support
 > Luis Ho, Zhiyuan Li, Zezhong Liang, Li Shao, Ran Wang,
