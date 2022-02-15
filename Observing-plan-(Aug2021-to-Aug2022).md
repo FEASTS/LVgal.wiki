@@ -11,7 +11,7 @@ opid| Galaxy |  Expected | central ra&dec, length | Related project|  Feature of
 2 | N660  |  Oct/Sep    |  | 6  | polar-ring
 3 | N1055 | Oct    |40.4404,0.4478,1  | 5  | Among SINGG-DR2 (H-alpha images)
 4 | N891  |  Oct/Nov/Dec |  | 8  | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) edge-on, plenty of unresolved HI in the CGM from stacking of GBT data (Das+20)
-5 | N2903 | Jan    |  | 1 | i~65 deg, relatively isolated and mildly inclined; barred, concentration of CO and HCN in the center
+5 | N2903 | Jan    |143.0442,21.5081,1  | 1 | i~65 deg, relatively isolated and mildly inclined; barred, concentration of CO and HCN in the center
 6 | N4532 |  Feb    |   | 3 | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) interacting system with a several 100-kpc HI tail, near N4636 group but not covered by the 2020 observation. In synergy with WALLABY
 7 | N3169/65 |    Feb  |   | 4  | interacting, N3169/3166/3165 (Sextans group) (Lee-Waddell+12)
 8 | N4631/56 | Mar     |   | 2  | interacting, bright X-ray and radio halo. The Whale galaxy. Re-observe to get better data.
