@@ -17,6 +17,7 @@
 * Cheng Li (THU)
 * 🐰 Fujia Li (USTC)
 * 🐰 Hangyuan Li (PKU/KIAA)
+* Jiangtao Li (NJU)
 * Zhiyuan Li (NJU)
 * 🐰 Zezhong Liang (PKU/KIAA)
 * 🐰 Ziming Liu (NAOC)
