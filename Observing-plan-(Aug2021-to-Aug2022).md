@@ -14,14 +14,14 @@ opid| Galaxy |  Expected | central ra&dec, length | Related project|  Feature of
 5 | N2903 | Jan    |143.0442,21.5081,1  | 1 | i~65 deg, relatively isolated and mildly inclined; barred, concentration of CO and HCN in the center
 6 | N4532 |  Feb    |188.4250,5.8118,1.5*2.0   | 3 | ([Sample-II](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary)) interacting system with a several 100-kpc HI tail, near N4636 group but not covered by the 2020 observation. In synergy with WALLABY
 7 | N3169/65 |    Feb  |153.6220,3.4479,1.5   | 4  | interacting, N3169/3166/3165 (Sextans group) (Lee-Waddell+12)
-8 | N4631/56 | Mar     |   | 2  | interacting, bright X-ray and radio halo. The Whale galaxy. Re-observe to get better data.
-9 | N3344 |   Mar   |   | 1  | i~0 deg
-10 | N4725/47 |   Mar   |   | 4  | Only one arm; interacting N4725/4747 group (Lee-Waddell+16)
-11 | N3521 |    Mar  |   | 1, 5  | i~73 deg. Among SINGG-DR2 (H-alpha images)
-12 | N4826 |  Apr |  | 1 | Evil Eye, as an ET galaxy but a lot of HI.
-13 | N5194 |    Apr  |   | 1,4,7  | M51a, interacting, extensively studied
-14 | N4559 | Apr     |   | 1 | i~57 deg
-15 | N5055 |  Apr |  | 1 | M63, i~64 deg
+8 | N4631/56 | Mar     |190.70265,32.4058,1.6*1.5   | 2  | interacting, bright X-ray and radio halo. The Whale galaxy. Re-observe to get better data.
+9 | N3344 |   Mar   |160.8792,24.9206,1   | 1  | i~0 deg
+10 | N4725/47 |   Mar   |192.75,25.66,1.5   | 4  | Only one arm; interacting N4725/4747 group (Lee-Waddell+16)
+11 | N3521 |    Mar  |166.4542,-0.0322,1.1   | 1, 5  | i~73 deg. Among SINGG-DR2 (H-alpha images)
+12 | N4826 |  Apr |194.1821,21.6827,1  | 1 | Evil Eye, as an ET galaxy but a lot of HI.
+13 | N5194 |    Apr  |202.5513,47.2787,1   | 1,4,7  | M51a, interacting, extensively studied
+14 | N4559 | Apr     |188.9902,27.96,1.1   | 1 | i~57 deg
+15 | N5055 |  Apr |198.9554,42.0292,1  | 1 | M63, i~64 deg
 16 | N4565 | Apr | | 8 | Needle galaxy, edge-on
 17 | N5907 |  Apr/May |  | 2,7,8 | Edge-on, strong tidal loops in the optical, warped HI disk showing sign of interaction with small companion
 18 | N628 |  Jul |  | 1,7 | M87, i~35 deg
