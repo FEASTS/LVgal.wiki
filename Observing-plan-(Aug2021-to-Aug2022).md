@@ -22,7 +22,7 @@ opid| Galaxy |  Expected | central ra&dec, length | Related project|  Feature of
 13 | N5194 |    Apr  |202.5513,47.2787,1   | 1,4,7  | M51a, interacting, extensively studied
 14 | N4559 | Apr     |188.9902,27.96,1.1   | 1 | i~57 deg
 15 | N5055 |  Apr |198.9554,42.0292,1  | 1 | M63, i~64 deg
-16 | N4565 | Apr | | 8 | Needle galaxy, edge-on
+16 | N4565 | Apr |189.0829,25.9928,1 | 8 | Needle galaxy, edge-on
 17 | N5907 |  Apr/May |  | 2,7,8 | Edge-on, strong tidal loops in the optical, warped HI disk showing sign of interaction with small companion
 18 | N628 |  Jul |  | 1,7 | M87, i~35 deg
 0 |       |         |   |    |
