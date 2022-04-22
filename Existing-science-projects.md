@@ -15,6 +15,6 @@ ID | project name | targets | conductor| supporter
 6 💚 | Polar ring galaxies | N660, N4632  | 🐰/🐻 Xinkai Chen | Xu Kong, Jing Wang
 7 💙 | BATC+FAST study of nearby galaxies | N628, N5194, N5907 |Hu Zou, Zhiming Zhou | Jing Wang
 8 💙 | Extraplanar HI | N891, N5907, N4517, N5775, N4565 | 🐰 Dong Yang | Jing Wang
-9 💚 ｜ Early type galaxies | 🐰 Hangyuan Li | Jing Wang
+9 💚 | Early type galaxies | N4826 | 🐰 Hangyuan Li | Jing Wang
 
 
