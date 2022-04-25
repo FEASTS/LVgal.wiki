@@ -22,9 +22,10 @@ opid| Galaxy |  Expected | central ra&dec, length | Related project|  Feature of
 13 | N5194 |    Apr  |202.5513,47.2787,1   | 1,4,7  | M51a, interacting, extensively studied
 14 | N4559 | Apr     |188.9902,27.96,1.1   | 1 | i~57 deg
 15 | N5055 |  Apr |198.9554,42.0292,1  | 1 | M63, i~64 deg
-16 | N4565 | Apr |189.0829,25.9928,1 | 8 | Needle galaxy, edge-on
-17 | N4517 | Apr | | 8 |edge-on, potentially interacting, signature of Halpha kinematic peculiarity in the center
-18 | N5907 |  Apr/May |  | 2,7,8 | Edge-on, strong tidal loops in the optical, warped HI disk showing sign of interaction with small companion
-19 | N5775 | May | |8 | Edge-on, interacting with a dwarf
-20 | N628 |  Jul |  | 1,7 | M87, i~35 deg
+16 | N4565 | Apr |189.0829,25.9928,1 | 8 | Needle galaxy, edge-on, deg=90,  needle
+17 | N4244 |Apr | |8 | edge-on, deg=90, silver needle
+18 | N4517 | Apr | | 8 |high inclination, potentially interacting, signature of Halpha kinematic peculiarity in the center
+19 | N5907 |  Apr/May |  | 2,7,8 | Edge-on, deg=90, strong tidal loops in the optical, warped HI disk showing sign of interaction with small companion
+20 | N5775 | May | |8 | high inclination, interacting with a dwarf, deg=84
+21 | N628 |  Jul |  | 1,7 | M87, i~35 deg
 0 |       |         |   |    |
