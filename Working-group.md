@@ -6,7 +6,7 @@ Note:
 > Yingjie Jing, Ziming Liu, Lister Staveley-Smith, Jie Wang, Jing Wang, Shun Wang, **Dong Yang**
 
 ### TWG2: interferometric HI data
-> Guilin Liu, Hongxin Zhang
+> Guilin Liu, Hongxin Zhang, Xinkai Chen
 
 ### TWG3: advanced HI data products
 > Se-Heon Oh
