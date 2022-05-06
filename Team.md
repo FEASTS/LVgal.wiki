@@ -30,6 +30,7 @@
 * Jie Wang (NAOC)
 * Jing Wang (KIAA)
 * Ran Wang (KIAA)
+* 🐰 Shun Wang (PKU/KIAA)
 * Ivy Wong (CSIRO)
 * 🐰 Dong Yang (PKU/KIAA)
 * Hongxin Zhang (USTC)
