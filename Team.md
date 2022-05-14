@@ -24,6 +24,7 @@
 * Guilin Liu (USTC)
 * Gerhardt Meurer (UWA)
 * Se-Heon Oh (Sejiong Uni)
+* Nickolas Pingel (ANU)
 * Li Shao (NAOC)
 * Yong Shi (NJU)
 * Lister Staveley-Smith (UWA)
