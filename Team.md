@@ -9,7 +9,7 @@
 * Bi-Qing For (UWA)
 * Hong Guo (SHAO)
 * Luis Ho (KIAA)
-* 🐻 Meicun Hou (KIAA)
+* Li-Gang Hou (NAOC)
 * Kohei Inayoshi (KIAA)
 * 🐻 Yingjie Jing (NAOC)
 * Xu Kong (USTC)
