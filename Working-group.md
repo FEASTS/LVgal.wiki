@@ -17,6 +17,10 @@ Note:
 ### TWG5: FAST+interferometric data combination
 > Nickolas Pingel, Jing Wang, Lister Staveley-Smith, Shun Wang
 
+### TWG6: FAST instrumental tests
+> Li-Gang Hou
+
+
 ### TWG6: theory support
 > Kohei Inayoshi 
 
