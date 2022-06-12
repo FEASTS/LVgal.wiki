@@ -21,7 +21,7 @@ Note:
 > Kohei Inayoshi 
 
 ### TWG7: FAST instrumental tests
-> Li-Gang Hou
+> Li-Gang Hou, Ningyu Tang
 
 
 
