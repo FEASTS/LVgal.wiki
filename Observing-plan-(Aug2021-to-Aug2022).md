@@ -27,5 +27,5 @@ opid| Galaxy |  Expected | central ra&dec, length | Related project|  Feature of
 18 | N4517 | Apr | | 8 |high inclination, potentially interacting, signature of Halpha kinematic peculiarity in the center
 19 | N5907 |  Apr/May |  | 2,7,8 | Edge-on, deg=90, strong tidal loops in the optical, warped HI disk showing sign of interaction with small companion
 20 | N5775 | May | |8 | high inclination, interacting with a dwarf, deg=84
-21 | N628 |  Jul |  | 1,7 | M87, i~35 deg
+21 | N628 |  Jul |  | 1,7 | M74, i~35 deg
 0 |       |         |   |    |
