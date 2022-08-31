@@ -16,15 +16,22 @@ This program, **FEASTS-LVgal** studies the evolution of Local Volume galaxies wi
 
 The survey uses a fast-OTF mode, with speed equivalent to drift, and cover the same field multiple (>=5) times to reduce the contamination from RFI and other artifacts. 
 
-During the preparation of this program (winter of 2020), the survey has conducted experimental observation, mapping with 1-2 drift-scan depth the HI in/around
+The first-stage goal is to map with 6 drift-scan depth:
+* [A flux-complete sample](https://github.com/FEASTS/space/wiki/Sample-I:flux-limited) of 118 galaxies whose HI disks can be resolved by FAST.
+
+
+During Aug 2021-Aug 2022, the team has mapped
+* 18 well-resolved nearby galaxies, which have characteristic RHI>3FWHM the PSF of FAST, or have signature of extended but unconfirmed HI in the literature. All these galaxies have existing interferometric HI images.
+The observation reached a planned 5-sigma limit N_HI~ 10^17.9 cm^2 (20 km/s line widths assumed).
+An atlas of the first 10 galaxies is shown below
+![atlas2022](https://github.com/FEASTS/LVgal/blob/main/image/FEASTS2022.png)
+
+The goal for Aug 2022-Aug 2023 is to map with 6 drift-scan depth:
+* 10-20 well-resolved nearby galaxies, which have characteristic RHI>3FWHM the PSF of FAST, or have signature of extended but unconfirmed HI in the literature. All these galaxies have existing interferometric HI images.
+
+
+During the preparation of this program (winter of 2020), the survey also conducted experimental observation, mapping with 1-2 drift-scan depth the HI in/around
 * the galaxy NGC 925
 * the group NGC 4631
 ![N925](https://github.com/FEASTS/space/blob/main/image/N925.png)
 ![N4631](https://github.com/FEASTS/space/blob/main/image/N4631.png)
-
-The next step is to map with 5 drift-scan depth:
-* 10-20 well-resolved nearby galaxies, which have characteristic RHI>3FWHM the PSF of FAST, or have signature of extended but unconfirmed HI in the literature. All these galaxies have existing interferometric HI images.
-
-The first-stage goal is to map with 5 drift-scan depth:
-* [A flux-complete sample](https://github.com/FEASTS/space/wiki/Sample-I:flux-limited) of 118 galaxies whose HI disks can be resolved by FAST.
-* [Supplementary sample](https://github.com/FEASTS/space/wiki/Sample-II:-supplementary) of other interesting sources proposed by team members.
