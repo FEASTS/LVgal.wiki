@@ -5,7 +5,6 @@
 ### Current member list
 > Note: 🐰 - PhD students, 🐻 - junior postdoc
 
-* 🐰 Huilin Chen (PKU/KIAA)
 * Bi-Qing For (UWA)
 * Hong Guo (SHAO)
 * Luis Ho (KIAA)
@@ -30,9 +29,12 @@
 * Lister Staveley-Smith (UWA)
 * Jie Wang (NAOC)
 * Jing Wang (KIAA)
+* Lan Wang (NAOC)
 * Ran Wang (KIAA)
 * 🐰 Shun Wang (PKU/KIAA)
 * Ivy Wong (CSIRO)
 * 🐰 Dong Yang (PKU/KIAA)
 * Hongxin Zhang (USTC)
 * 🐻 Pei Zuo (KIAA/UWA)
+* Zhiming Zhou (NAOC)
+* Hu Zou (NAOC)
