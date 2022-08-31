@@ -27,7 +27,7 @@ During Aug 2021-Aug 2022, the team has mapped
 The observation reached a planned 5-sigma limit N_HI~ 10^17.9 cm^2 (20 km/s line widths assumed).
 An atlas of the first 10 galaxies is shown below at the top of this page.
 We also highlight the FAST(FEASTS)+WSRT(HALOGAS) combined HI image of the NGC 4631 group:
-![n4631_fast_wsrt](http://kavli.pku.edu.cn/~jwang/FEASTS_pic/n4631_fast_wsrt.png)
+
 
 
 The goal for Aug 2022-Aug 2023 is to map with 6 drift-scan depth:
