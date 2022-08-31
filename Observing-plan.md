@@ -4,7 +4,7 @@ Note:
 * From [Sample I](https://github.com/FEASTS/space/wiki/Sample-I:flux-limited) if not specified.
 * Blank == not determined/claimed yet.
 
-###Aug2022 to Aug2023###
+### Aug2022 to Aug2023
 opid| Galaxy |  Expected | central ra&dec, length | Related project|  Feature of the target
 | -- | -- |:--------:|------|------|:------:|
 0|  NGC628 | -- |:--------:|------|------|:------:|
@@ -34,7 +34,7 @@ opid| Galaxy |  Expected | central ra&dec, length | Related project|  Feature of
 24| MCG10-21-006 | -- |:--------:|------|------|:------:|
 25| NGC2541 | -- |:--------:|------|------|:------:|
 
-###Aug2021 to Aug2022###
+### Aug2021 to Aug2022
 opid| Galaxy |  Expected | central ra&dec, length | Related project|  Feature of the target
 | -- | -- |:--------:|------|------|:------:|
 1 | N925  | Oct/Sep     |36.8083,33.5783,1  | 1  | i~66 deg, one of the targets in the experimental survey of 2020, re-observe to achieve better quality
