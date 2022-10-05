@@ -27,6 +27,7 @@
 * Li Shao (NAOC)
 * Yong Shi (NJU)
 * Lister Staveley-Smith (UWA)
+* Fabian Walter (MPIA)
 * Jie Wang (NAOC)
 * Jing Wang (KIAA)
 * Lan Wang (NAOC)
