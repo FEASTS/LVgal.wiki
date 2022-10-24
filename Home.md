@@ -6,12 +6,13 @@ Welcome to the FEASTS wiki!
 This program, **FEASTS-LVgal** studies the evolution of Local Volume galaxies with grand HI disks. Its sister program [FEASTS-env](https://github.com/FEASTS/env/wiki) studies the evolution of galaxies in groups and clusters.
  The major science goals of **FEASTS-LVgal** include but are not limited to the following:
 
-* A bench mark sample for studying the Local Volume galaxies. 
+* A bench mark sample for studying the Local Volume galaxies.
+* A census of diffuse HI and HI clouds in the IGM/CGM of galaxies.
+* A statistical measure of HI radial profiles in/above the CGM-disk interface.
 * Modification to the star formation law and star formation theories.
-* The first statistical measure of HI radial profiles in the CGM-disk interface. 
-* A census of HI clouds in the CGM of many galaxies.
-* A new census of HI-rich dwarf satellites. 
-* Environmental effects that process galaxies to the very HI-poor regime. 
+* Footprints of stellar and AGN feedbacks in the diffuse HI.
+* A new census of HI-rich dwarf satellites.
+* Environmental effects that accrete or deplete gas in galaxies.
 * The continuity equation of baryonic flow from the CGM to the ISM.
 
 The survey uses a fast-OTF mode, with speed equivalent to drift, and cover the same field multiple (>=5) times to reduce the contamination from RFI and other artifacts. 
