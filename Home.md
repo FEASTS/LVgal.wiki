@@ -19,12 +19,12 @@ The survey uses a fast-OTF mode, with speed equivalent to drift, and cover the s
 The first-stage goal is to map with 6 drift-scan depth:
 * [A flux-complete sample](https://github.com/FEASTS/space/wiki/Sample-I:flux-limited) of 118 galaxies whose HI disks can be resolved by FAST.
 
-Below is a look-back timeline of the program:
+Below is a history of the program as a function of look-back time:
 
-> The goal for **Aug 2022-Aug 2023** is to map with 6 drift-scan depth:
+> **Aug 2022-Aug 2023**, stage II. The team is going to map with 6 drift-scan depth:
 >  * 15-20 well-resolved nearby galaxies, which have characteristic RHI>3FWHM the PSF of FAST, or have signature of extended but unconfirmed HI in the literature. All these galaxies have existing interferometric HI images.
 
-> During **Aug 2021-Aug 2022**, the team has mapped
+> **Aug 2021-Aug 2022**, stage I. The team has mapped
 >  * 20 well-resolved nearby galaxies, which have characteristic RHI>3FWHM the PSF of FAST, or have signature of extended but unconfirmed HI in the literature. All these galaxies have existing interferometric HI images. The observations reached a planned 5-sigma limit N_HI~ 10^17.9 cm^2 (20 km/s line widths assumed).
 
-> During the preparation of this program (**winter of 2020**), the survey also conducted experimental observation, mapping with 1-2 drift-scan depth the HI in/around
+> **winter of 2020**, experimental observations. The team mapped with 1-2 drift-scan depth the HI in/around the galaxy N925 and the group N4631. The data were not really due to frequent RFI contaminations, but the detection of large-scale and low-density HI encouraged us to launch the program.
