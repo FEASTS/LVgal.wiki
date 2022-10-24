@@ -1,7 +1,7 @@
 ### Organizing team
 * **Jie Wang** (co-PI, NAOC, jie.wang[at]nao.cas.cn)
 * **Jing Wang** (co-PI, KIAA, jwang_astro[at]pku.edu.cn)
-* **Dong Yang** (project manager)
+* **Dong Yang** (project manager, 🐰 KIAA)
 
 ### Current member list
 > Note: 🐰 - PhD students, 🐻 - junior postdoc
