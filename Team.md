@@ -10,6 +10,7 @@
 * Hong Guo (SHAO)
 * Luis Ho (KIAA)
 * Li-Gang Hou (NAOC)
+* 🐻 Weida Hu (UCSB)
 * Kohei Inayoshi (KIAA)
 * 🐻 Yingjie Jing (NAOC)
 * Xu Kong (USTC)
