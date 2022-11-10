@@ -13,6 +13,7 @@
 * 🐻 Weida Hu (UCSB)
 * Kohei Inayoshi (KIAA)
 * 🐻 Yingjie Jing (NAOC)
+* Peter Kamphuis (Ruhr University Bochum)
 * Xu Kong (USTC)
 * Karen Lee-Waddell (UWA)
 * Cheng Li (THU)
