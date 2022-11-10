@@ -9,10 +9,10 @@ Note:
 > **Xinkai Chen**, Kelley Hess, Lister Staveley-Smith, Ran Wang, Jing Wang, Fabian Walter
 
 ### TWG3: multi-wavelength data
-> Cheng Li, **Xuchen Lin**, Li Shao, Ran Wang, Zhimin Zhou, Hu Zou
+> Weida Hu, Cheng Li, **Xuchen Lin**, Eric Peng, Li Shao, Lu Shen, Ran Wang, Zhimin Zhou, Hu Zou
 
 ### TWG4: HI kinematics
-> Se-Heon Oh, 
+> Se-Heon Oh, Peter Kamphuis
 
 ### TWG5: theoretical support
 > Kohei Inayoshi, 
