@@ -13,7 +13,7 @@ ID | project name | targets | conductor| supporter
 4 💚 | The fate of HI and SFR in galactic mergers | N3169/65, N4725/44, N5194, N4631/56, etc | 🐰 Shun Wang | Karren Lee-Waddell, Jing Wang
 5 💙 | The distribution of H-alpha (SINGG) and HI in galaxies | N3521, N4517, N1055, N2967, 091-044 (UGC9299) | Ivy Wong | Gerhardt Meurer
 6 💚 | Polar ring galaxies | N660, N4632  | 🐰/🐻 Xinkai Chen | Xu Kong, Jing Wang
-7 💙 | BATC+FAST study of nearby galaxies | N628, N5194, N5907 |Hu Zou, Zhiming Zhou | Jing Wang
+7 💙 | DESI/BATC+FAST study of nearby galaxies | N628, N5194, N5907 |Hu Zou, Zhiming Zhou | Jing Wang
 8 💚 | Extraplanar HI | N925, N891, N5907, N4244, N4517, N5775, N4565 | 🐰 Dong Yang | Jing Wang
 9 💚 | HI of the Early-type galaxy N4826 | N4826 | 🐰 Xuchen Lin | Jing Wang
 
