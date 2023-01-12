@@ -1,7 +1,7 @@
 Note: 
 * 💚  with observation completed to some extent
 * 💙  in queque
-* 🖤  mark the 3 targets (M31, M33, N598) excluded due to large size and inclusion in other programs. The M31 & M33 group is the target of another FAST key program (>300 hours, PI: Jie Wang), so not included in this program (though they are listed at the end of this table).
+* 🖤  mark the 3 targets (M31, M33=NGC598) excluded due to large size and inclusion in other programs. The M31 & M33 group is the target of another FAST key program (>300 hours, PI: Jie Wang), so not included in this program (though they are listed at the end of this table).
 
 ID|Name|ra|dec|cz|fHI|dHI|L| HI interferometry data | IFU/CO/HCN/H-alpha images
 | -- | -------- |:------:|:------:|:------:|:------:|:------:|:------:|:------:|:---:|
@@ -126,7 +126,7 @@ ID|Name|ra|dec|cz|fHI|dHI|L| HI interferometry data | IFU/CO/HCN/H-alpha images
 118|IC4182|196.4563|37.6044|321.0|51.1|6.7|1.0|  |
 119 💚 |MESSIER101|210.8033|54.3506|240.0|636.8|23.9|1.6|  |
 120 🖤 |MESSIER031|10.6854|41.2692|-296.0|38018.9|189.6|12.6|  |
-121 🖤 |MESSIER033|23.4617|30.6603|-182.0|12359.5|107.4|7.2|  |
+
 
 
 
