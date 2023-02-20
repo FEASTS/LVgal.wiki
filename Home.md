@@ -19,6 +19,8 @@ The survey uses a fast-OTF mode, with speed equivalent to drift, and cover the s
 The first-stage goal is to map with 6 drift-scan depth:
 * [A flux-complete sample](https://github.com/FEASTS/space/wiki/Sample-I:flux-limited) of 118 galaxies whose HI disks can be resolved by FAST.
 
+The data is released [here](http://kavli.pku.edu.cn/~jwang/FEASTS_data.html), with a min{2-year, publication of paper} timeline.
+
 Below is a history of the program as a function of look-back time:
 
 > **Aug 2022-Aug 2023**, observations 2023. The team is going to map with 6 drift-scan depth:
