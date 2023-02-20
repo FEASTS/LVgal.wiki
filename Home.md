@@ -1,4 +1,4 @@
-Welcome to the FEASTS wiki!
+Welcome to the FEASTS wiki! [The data release page is here.](http://kavli.pku.edu.cn/~jwang/FEASTS_data.html)
 
 **FEASTS** (FAST Extended-Atlas-of-Selected-Targets Survey) is a long-term image survey of extended HI in/surrounding galaxies in the Local Volume. It takes advantage of the high sensitivity and low side-lobe of [FAST](https://fast.bao.ac.cn/) (Five-hundred-meter Aperture Spherical radio Telescope) in China, and aims to map the extended and low-surface density HI, which is typically missed in interferometric observations.
 
@@ -14,12 +14,8 @@ This program, **FEASTS-LVgal** studies the evolution of Local Volume galaxies wi
 * Environmental effects that accrete or deplete gas in galaxies.
 * The continuity equation of baryonic flow from the CGM to the ISM.
 
-The survey uses a fast-OTF mode, with speed equivalent to drift, and cover the same field multiple (>=5) times to reduce the contamination from RFI and other artifacts. 
-
-The first-stage goal is to map with 6 drift-scan depth:
+The survey uses a fast-OTF mode, with speed equivalent to drift, and cover the same field multiple (>=5) times to reduce the contamination from RFI and other artifacts. The first-stage goal is to map with 6 drift-scan depth:
 * [A flux-complete sample](https://github.com/FEASTS/space/wiki/Sample-I:flux-limited) of 118 galaxies whose HI disks can be resolved by FAST.
-
-The data is released [here](http://kavli.pku.edu.cn/~jwang/FEASTS_data.html), with a min{2-year, publication of paper} timeline.
 
 Below is a history of the program as a function of look-back time:
 
