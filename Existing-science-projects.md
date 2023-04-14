@@ -8,12 +8,12 @@ Note:
 ID | project name | targets | conductor| supporter
 | -- |:--------:|------|:------:|:------:|
 9 💚| MHI-Mst-Mhalo relation for galaxies down to a stellar mass of 1e6 Msun | all detected galaxies | 🐰 Xiao Li | Cheng Li, Houjun Mo, Jing Wang 
-8 💚 | Diffuse HI in the N4631/N4656 group | N4631/56 |  Jing Wang | Se-Heon Oh
+8 💚| A FAST+AKSAP study of the extraordinary HI tail in the N4532 group | N4532 | Lister Staveley-Smith | Jing Wang
 7 💚 | The fate of HI and SFR in galactic mergers | N3169/65, N4725/44, N5194, N4631/56, etc | 🐰 Shun Wang | Karren Lee-Waddell, Jing Wang
 6 💙 | The distribution of H-alpha (SINGG) and HI in galaxies | N3521, N4517, N1055, N2967, 091-044 (UGC9299) | Ivy Wong | Gerhardt Meurer
 5 💚 | Polar ring galaxies | N660, N4632  | 🐰/🐻 Xinkai Chen | Xu Kong, Jing Wang
 4 💙 | DESI/BATC+FAST study of nearby galaxies | N628, N5194, N5907 |Hu Zou, Zhiming Zhou | Jing Wang
 3 💚 | Edge-on view of diffuse HI in and around galaxies | all edge-on galaxies | 🐰 Dong Yang | Jing Wang
 2 💚 |The role and information of diffuse HI in star formation and feedback | all face-on galaxies | 🐰 Xuchen Lin | Jing Wang
-1 ❤️ | A FAST+AKSAP study of the extraordinary HI tail in the N4532 group | N4532 | Lister Staveley-Smith | Jing Wang
+1  ❤️ |  Diffuse HI in the N4631/N4656 group | N4631/56 |  Jing Wang | Se-Heon Oh
 
