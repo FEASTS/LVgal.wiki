@@ -15,6 +15,5 @@ ID | project name | targets | conductor| supporter
 4 💙 | DESI/BATC+FAST study of nearby galaxies | N628, N5194, N5907 |Hu Zou, Zhiming Zhou | Jing Wang
 3 💚 | Edge-on view of diffuse HI in and around galaxies | all edge-on galaxies | 🐰 Dong Yang | Jing Wang
 2 💚 |The role and information of diffuse HI in star formation and feedback | all face-on galaxies | 🐰 Xuchen Lin | Jing Wang
-
 1 ❤️ | A FAST+AKSAP study of the extraordinary HI tail in the N4532 group | N4532 | Lister Staveley-Smith | Jing Wang
 
