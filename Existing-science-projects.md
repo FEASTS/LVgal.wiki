@@ -7,6 +7,7 @@ Note:
 
 ID | project name | targets | conductor| supporter
 | -- |:--------:|------|:------:|:------:|
+10 💚| A close comparison between observed and simulated galaxy pairs | all detected pairs | 🐰 Wenlin Ma | Hong Guo 
 9 💚| MHI-Mst-Mhalo relation for galaxies down to a stellar mass of 1e6 Msun | all detected galaxies | 🐰 Xiao Li | Cheng Li, Houjun Mo, Jing Wang 
 8 💚| A FAST+AKSAP study of the extraordinary HI tail in the N4532 group | N4532 | Lister Staveley-Smith | Jing Wang
 7 💚 | The fate of HI and SFR in galactic mergers | N3169/65, N4725/44, N5194, N4631/56, etc | 🐰 Shun Wang | Karren Lee-Waddell, Jing Wang
