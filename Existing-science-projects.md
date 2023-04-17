@@ -7,7 +7,7 @@ Note:
 
 ID | project name | targets | conductor| supporter
 | -- |:--------:|------|:------:|:------:|
-12 💙| The CO-HI relation on the gas distribution and kinematics | 🐰   | Ran Wang
+12 💙| The CO-HI relation on the gas distribution and kinematics | all galaxies which have CO images  | 🐰   | Ran Wang
 11 💚| AGN feedback and fueling of the HI | all AGN hosts | Jinyi Shangguan | Luis Ho
 10 💚| A close comparison between observed and simulated galaxy pairs | all detected pairs | 🐰 Wenlin Ma | Hong Guo 
 9 💚| MHI-Mst-Mhalo relation for galaxies down to a stellar mass of 1e6 Msun | all detected galaxies | 🐰 Xiao Li | Cheng Li, Houjun Mo, Jing Wang 
