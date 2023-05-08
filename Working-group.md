@@ -14,13 +14,13 @@ Note:
 ### TWG4: HI kinematics
 > Se-Heon Oh, Peter Kamphuis
 
-### TWG5: theoretical support
-> Kohei Inayoshi, 
+### TWG5: ISM theory
+> Kohei Inayoshi, Daniel Q. Wang
 
-### TWG6: FAST instrumental tests
+### TWG6: FAST instruments
 > Li-Gang Hou, Ningyu Tang, 
 
-### TWG7: proposal team
+### TWG7: proposal
 >(2021) Luis Ho, Kohei Inayoshi, Zhiyuan Li, Guilin Liu, Se-heon Oh, Li Shao, Yong Shi, Lister Staveley-Smith, Jie Wang, Jing Wang, Ran Wang, Pei Zuo
 
 >(2022) Luis Ho, Kohei Inayoshi, Zhiyuan Li, Se-heon Oh, Yong Shi, Lister Staveley-Smith, Guilin Liu, Jie Wang, Jing Wang, Ran Wang, Shun Wang, Dong Yang, Hongxin Zhang
