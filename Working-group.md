@@ -20,5 +20,8 @@ Note:
 ### TWG6: FAST instrumental tests
 > Li-Gang Hou, Ningyu Tang, 
 
-
+### TWG7: proposal team
+>(2021) Luis Ho, Kohei Inayoshi, Zhiyuan Li, Guilin Liu, Se-heon Oh, Li Shao, Yong Shi, Lister Staveley-Smith, Jie Wang, Jing Wang, Ran Wang, Pei Zuo
+>(2022) Luis Ho, Kohei Inayoshi, Zhiyuan Li, Se-heon Oh, Yong Shi, Lister Staveley-Smith, Guilin Liu, Jie Wang, Jing Wang, Ran Wang, Shun Wang, Dong Yang, Hongxin Zhang
+>(2023) Luis Ho, Xu Kong, Zhiyuan Li, Xuchen Lin, Se-heon Oh, Yong Shi, Lister Staveley-Smith, Guilin Liu, Jing Wang, Ran Wang, Shun Wang, Dong Yang
 
