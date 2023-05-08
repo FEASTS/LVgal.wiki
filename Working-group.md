@@ -6,10 +6,10 @@ Note:
 > Yingjie Jing, Ziming Liu, Lister Staveley-Smith, Jie Wang, Jing Wang, Shun Wang, **Dong Yang**
 
 ### TWG2: interferometric HI data, FAST+interferometric data combination
-> **Xinkai Chen**, Kelley Hess, Lister Staveley-Smith, Ran Wang, Jing Wang, Fabian Walter
+> Xinkai Chen, Kelley Hess, **Xuchen Lin**, Lister Staveley-Smith, Ran Wang, Jing Wang, Fabian Walter
 
 ### TWG3: multi-wavelength data
-> Weida Hu, Cheng Li, **Xuchen Lin**, Eric Peng, Li Shao, Lu Shen, Ran Wang, Zhimin Zhou, Hu Zou
+> Weida Hu, Cheng Li, Xuchen Lin, Eric Peng, Li Shao, Lu Shen, Ran Wang, **Shun Wang**, Zhimin Zhou, Hu Zou
 
 ### TWG4: HI kinematics
 > Se-Heon Oh, Peter Kamphuis
