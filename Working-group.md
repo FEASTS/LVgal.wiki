@@ -1,6 +1,6 @@
 Note:
 * TWG: technique working group
-
+* CE: consulting experts
 
 ### TWG1: FAST HI data observation & processing
 > Yingjie Jing, Ziming Liu, Lister Staveley-Smith, Jie Wang, Jing Wang, Shun Wang, **Dong Yang**
@@ -14,16 +14,17 @@ Note:
 ### TWG4: HI kinematics
 > Se-Heon Oh, Peter Kamphuis
 
-### TWG5: ISM theory
-> Kohei Inayoshi, Daniel Q. Wang
+### CE1: ISM theory
+> Kohei Inayoshi, Daniel Q. Wang, Feng Yuan
 
-### TWG6: FAST instruments
+### CE2: FAST instruments
 > Li-Gang Hou, Ningyu Tang, 
 
-### TWG7: FAST observing proposal
+### FAST proposal preparation team
+
 >(2021) Luis Ho, Kohei Inayoshi, Zhiyuan Li, Guilin Liu, Se-heon Oh, Li Shao, Yong Shi, Lister Staveley-Smith, Jie Wang, Jing Wang, Ran Wang, Pei Zuo
 
 >(2022) Luis Ho, Kohei Inayoshi, Zhiyuan Li, Se-heon Oh, Yong Shi, Lister Staveley-Smith, Guilin Liu, Jie Wang, Jing Wang, Ran Wang, Shun Wang, Dong Yang, Hongxin Zhang
 
->(2023) Luis Ho, Xu Kong, Zhiyuan Li, Xuchen Lin, Se-heon Oh, Yong Shi, Lister Staveley-Smith, Guilin Liu, Jie Wang, Jing Wang, Ran Wang, Shun Wang, Dong Yang
+>(2023) Luis Ho, Xu Kong, Zhiyuan Li, Xuchen Lin, Se-heon Oh, Yong Shi, Lister Staveley-Smith, Guilin Liu, Jing Wang, Ran Wang, Shun Wang, Dong Yang
 
