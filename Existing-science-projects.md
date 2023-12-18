@@ -7,6 +7,7 @@ Note:
 
 ID | project name | targets | conductor| supporter
 | -- |:--------:|------|:------:|:------:|
+13 💚|Anomalous (high-velocity) diffuse HI gas clouds around the FEASTS galaxies  | all galaxies | Se-Heon Oh | Jing Wang
 12 💙| The CO-HI relation on the gas distribution and kinematics | all galaxies which have CO images  | 🐰   | Ran Wang
 11 💚| AGN feedback and fueling of the HI | all AGN hosts | Jinyi Shangguan | Luis Ho
 10 💚| A close comparison between observed and simulated galaxy pairs | all detected pairs | 🐰 Wenlin Ma | Hong Guo 
@@ -15,8 +16,8 @@ ID | project name | targets | conductor| supporter
 7 💚 | The fate of HI and SFR in galactic mergers | N3169/65, N4725/44, N5194, N4631/56, etc | 🐰 Shun Wang | Karren Lee-Waddell, Jing Wang
 6 💙 | The distribution of H-alpha (SINGG) and HI in galaxies | N3521, N4517, N1055, N2967, 091-044 (UGC9299) | Ivy Wong | Gerhardt Meurer
 5 💚 | Polar ring galaxies | N660, N4632  | 🐰/🐻 Xinkai Chen | Xu Kong, Jing Wang
-4 💙 | DESI/BATC+FAST study of nearby galaxies | N628, N5194, N5907 |Hu Zou, Zhiming Zhou | Jing Wang
+4 💚 | DESI/BATC+FAST study of nearby galaxies | N628, N5194, N5907 |Hu Zou, Zhiming Zhou | Jing Wang
 3 💚 | Edge-on view of diffuse HI in and around galaxies | all edge-on galaxies | 🐰 Dong Yang | Jing Wang
-2 💚 |The role and information of diffuse HI in star formation and feedback | all face-on galaxies | 🐰 Xuchen Lin | Jing Wang
+2 💚 | Quantifying the diffuse HI | all face-on galaxies | 🐰 Xuchen Lin, Jing Wang | 
 1  ❤️ |  Diffuse HI in the N4631/N4656 group | N4631/56 |  Jing Wang | Se-Heon Oh
 
