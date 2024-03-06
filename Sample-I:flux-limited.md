@@ -1,5 +1,6 @@
 Note: 
 * 💚  with observation completed to some extent
+* 💛  with observation covered in other frames
 * 💙  in queque
 * 🖤  mark the 3 targets (M31, M33=NGC598) excluded due to large size and inclusion in other programs. The M31 & M33 group is the target of another FAST key program (>300 hours, PI: Jie Wang), so not included in this program (though they are listed at the end of this table).
 
@@ -10,7 +11,7 @@ ID|Name|ra|dec|cz|fHI|dHI|L| HI interferometry data | IFU/CO/HCN/H-alpha images
 2 💚 |NGC4631|190.75|32.28|614.0|636.7|23.9|1.6*1.5 | HALOGAS|
 3 💚  |NGC628|24.185|15.7922|657.0|506.6|21.3|1.4 | THINGS | PHANGS-ALMA
 4 💚 |IC1613|16.2221|2.1269|-231.0|429.3|19.6|1.3 | VLA  |
-5 💚 |NGC4656|190.9775|32.1544|649.0|359.9|17.9|1.2 | VLA  |
+5 💛  N4631 |NGC4656|190.9775|32.1544|649.0|359.9|17.9|1.2 | VLA  |
 6 💙|NGC4395|186.4708|33.545|316.0|311.5|16.7|1.1 |WHISP  |
 7 💚 |NGC3521|166.4542|-0.0322|804.0|305.1|16.5|1.1 |THINGS  | SINGG2
 8 💚 |NGC4559|188.9921|27.9633|814.0|296.7|16.3|1.1 |HALOGAS  |
@@ -95,7 +96,7 @@ ID|Name|ra|dec|cz|fHI|dHI|L| HI interferometry data | IFU/CO/HCN/H-alpha images
 87 💚 |NGC3556|167.8792|55.6739|696.0|112.7|10.0|1.0|  |
 88 💙 |NGC4449|187.0467|44.0944|201.0|104.7|9.6|1.0|  |
 89 💚 |NGC2541|123.6671|49.0617|559.0|92.0|9.0|1.0|  |
-90|NGC5474|211.2587|53.6631|288.0|89.5|8.9|1.0|  |
+90 💛 N5457|NGC5474|211.2587|53.6631|288.0|89.5|8.9|1.0|  |
 91|NGC5585|214.9512|56.7303|303.0|86.3|8.7|1.0|  |
 92|NGC5204|202.4017|58.4178|201.0|78.7|8.3|1.0|  |
 93|NGC3184|154.5708|41.4244|592.0|64.9|7.5|1.0|  |
