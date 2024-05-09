@@ -7,6 +7,8 @@ Note:
 
 ID | Project name | Targets | Conductor| Supporter | Publication
 | -- |:--------:|------|:------:|:------:|:------:|
+18 💚 | Combining the 21-cm Emission Line and UV Absorption to Study HI in the CGM| all galaxies |  🐻 Zhijie Qu | Jing Wang |
+17 💚 | An Observation+simulation Study of NHI rdial profile Down to 5e17 cm^-2 | all face-on galaxies | 🐰 Xuchen Lin | Jing Wang |
 16 💚 | The Satellites around Targets of FEASTS | all galaxies | 🐰 student of Zhaowei Cai | Jie Wang | 
 15 💚 | Rotation curves out to half R_vir | all galaxies | 🐻 Toky H. Randriamampandry| Xuchen Lin, Jing Wang |
 14 💚 | The Survival of Diffuse HI around M51 | M51 | 🐰 Xuchen Lin | Jing Wang |
