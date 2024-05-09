@@ -21,6 +21,6 @@ ID | Project name | Targets | Conductor| Supporter | Publication
 5 💚 | Polar ring galaxies | N660, N4632  | 🐻 Xinkai Chen | Xu Kong, Jing Wang |
 4 💚 | DESI/BATC+FAST study of nearby galaxies | N628, N5194, N5907 |Hu Zou, Zhiming Zhou | Jing Wang |
 3 💚 | Edge-on view of diffuse HI in and around galaxies | all edge-on galaxies | 🐰 Dong Yang | Jing Wang |
-2 💚 | Quantifying the diffuse HI | all face-on galaxies | 🐰 Xuchen Lin, Jing Wang | Wang et al. 2024
+2 💚 | Quantifying the diffuse HI | all face-on galaxies | 🐰 Xuchen Lin, Jing Wang |  | Wang et al. 2024 |
 1  ❤️ |  Diffuse HI in the N4631/N4656 group | N4631/56 |  Jing Wang | Se-Heon Oh | Wang et al. 2023
 
