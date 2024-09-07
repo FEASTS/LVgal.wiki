@@ -16,6 +16,7 @@ The survey uses a fast-OTF mode, with speed equivalent to drift, and cover the s
 * [A flux-complete sample](https://github.com/FEASTS/space/wiki/Sample-I:flux-limited) of 118 galaxies whose HI disks can be resolved by FAST.
 
 Below is a history of the program as a function of look-back time:
+> **Aug 2024**. The team has observed in total 55 galaxies from the parent sample, and published 3 papers. 
 
 > **Aug 2022-Aug 2023**, observations 2023. The team is going to map with 6 drift-scan depth:
 >  * 15-20 well-resolved nearby galaxies, which have characteristic RHI>3FWHM the PSF of FAST, or have signature of extended but unconfirmed HI in the literature. All these galaxies have existing interferometric HI images.
