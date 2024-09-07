@@ -9,13 +9,13 @@ Note:
 > Xinkai Chen, Kelley Hess, **Xuchen Lin**, Lister Staveley-Smith, Ran Wang, Jing Wang, Fabian Walter
 
 ### TWG3: multi-wavelength data
-> Weida Hu, Cheng Li, Xuchen Lin, Eric Peng, Li Shao, Lu Shen, Ran Wang, **Shun Wang**, Zhimin Zhou, Hu Zou
+> Weida Hu, **Qifeng Huang**, Cheng Li, Xuchen Lin, Eric Peng, Li Shao, Lu Shen, Ran Wang, Zhimin Zhou, Hu Zou
 
 ### TWG4: HI kinematics
-> Se-Heon Oh, Peter Kamphuis
+> Se-Heon Oh, Toky Randriamampandry, 
 
 ### CE1: ISM theory
-> Kohei Inayoshi, Daniel Q. Wang, Feng Yuan
+> Kohei Inayoshi, Suoqing Ji, Daniel Q. Wang, Lile Wang
 
 ### CE2: FAST instruments
 > Li-Gang Hou, Ningyu Tang, 
