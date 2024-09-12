@@ -1,6 +1,6 @@
 Note:
 
->  💚 -on-going,  💙 -waiting for data, 💛 -suspended, ❤️ -completed
+>  💚 -on-going,  💙 -waiting for data, 💛 -suspended, :heartpulse: -completed
 
 > 🐰 -Phd student, 🐻 -postdoc
 
