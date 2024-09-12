@@ -3,7 +3,8 @@
 * **🐰 Dong Yang** (project manager, KIAA)
 * **🐰 Xuchen Lin** (project scientist, KIAA)
 
-### Current member list
+### Members 
+> People who contributed now and before
 > Note: 🐰 - PhD students, 🐻 - junior postdoc
 
 * Bi-Qing For (UWA)
