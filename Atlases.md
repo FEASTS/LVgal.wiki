@@ -1,0 +1,1 @@
+![The diffuse HI detected around the Whale (NGC 4631)](image/n4631_fast_wsrt.png)
