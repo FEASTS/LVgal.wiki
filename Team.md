@@ -1,7 +1,7 @@
 ### Organizing team
 * **Jing Wang** (PI, KIAA, jwang_astro[at]pku.edu.cn)
-* **🐰 Dong Yang** (project manager, KIAA)
-* **🐰 Xuchen Lin** (project scientist, KIAA)
+* **🐰 Dong Yang** (project manager, PKU)
+* **🐰 Xuchen Lin** (project scientist, PKU)
 
 ### Active Working Members
 
