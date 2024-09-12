@@ -4,23 +4,24 @@
 * **🐰 Xuchen Lin** (project scientist, KIAA)
 
 ### Working groups
-> TWG: technique working group
 
-> CE: consulting experts
+_ TWG: technique working group_
 
-* TWG1: FAST HI data observation & processing
+ _CE: consulting experts_
+
+* **TWG1: FAST HI data observation & processing**
 > Jing Wang, **Dong Yang**
 
-* TWG2: FEASTS+interferometry
+* **TWG2: FEASTS+interferometry**
 > **Xuchen Lin**, Lister Staveley-Smith, Jing Wang
 
-* TWG3: Multi-wavelength data
+* **TWG3: Multi-wavelength data**
 > Zheng Cai, Luis Ho, Weida Hu, Qifeng Huang, Zezhong Liang, **Zhijie Qu**, Eric Peng, Jinyi Shangguan, Lu Shen
 
-* TWG4: HI kinematics
+* **TWG4: HI kinematics**
 > Se-Heon Oh, Toky Randriamampandry, 
 
-* CE1: ISM theory
+* **CE1: ISM theory**
 > Kohei Inayoshi, Suoqing Ji, Daniel Q. Wang, Lile Wang
 
 ### FAST proposal preparation team
