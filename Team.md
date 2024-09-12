@@ -3,6 +3,35 @@
 * **🐰 Dong Yang** (project manager, KIAA)
 * **🐰 Xuchen Lin** (project scientist, KIAA)
 
+### Working groups
+> TWG: technique working group
+
+> CE: consulting experts
+
+* TWG1: FAST HI data observation & processing
+> Jing Wang, **Dong Yang**
+
+* TWG2: FEASTS+interferometry
+> **Xuchen Lin**, Lister Staveley-Smith, Jing Wang
+
+* TWG3: Multi-wavelength data
+> Zheng Cai, Luis Ho, Weida Hu, Qifeng Huang, Zezhong Liang, **Zhijie Qu**, Eric Peng, Jinyi Shangguan, Lu Shen
+
+* TWG4: HI kinematics
+> Se-Heon Oh, Toky Randriamampandry, 
+
+* CE1: ISM theory
+> Kohei Inayoshi, Suoqing Ji, Daniel Q. Wang, Lile Wang
+
+### FAST proposal preparation team
+
+>(2023) Luis Ho, Peng Jiang, Xu Kong, Zhiyuan Li, Xuchen Lin, Se-heon Oh, Li Shao, Yong Shi, Lister Staveley-Smith, Guilin Liu, Jing Wang, Ran Wang, Shun Wang, Dong Yang
+
+>(2022) Luis Ho, Kohei Inayoshi, Zhiyuan Li, Se-heon Oh, Yong Shi, Lister Staveley-Smith, Guilin Liu, Jie Wang, Jing Wang, Ran Wang, Shun Wang, Dong Yang, Hongxin Zhang
+
+>(2021) Luis Ho, Kohei Inayoshi, Zhiyuan Li, Guilin Liu, Se-heon Oh, Li Shao, Yong Shi, Lister Staveley-Smith, Jie Wang, Jing Wang, Ran Wang, Pei Zuo
+
+
 ### Members 
 > People who contributed now and before
 
