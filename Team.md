@@ -5,7 +5,7 @@
 
 ### Working groups
 
-_ TWG: technique working group_
+ _TWG: technique working group_
 
  _CE: consulting experts_
 
