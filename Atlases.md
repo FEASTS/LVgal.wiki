@@ -1,1 +1,0 @@
-![The diffuse HI around NGC 4631](image/n4631_fast_wsrt.png)
