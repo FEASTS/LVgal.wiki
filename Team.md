@@ -21,7 +21,7 @@
 * **TWG4: HI kinematics**
 > Enrico Di Teodoro, Se-Heon Oh, Toky Randriamampandry
 
-* **CE1: ISM theory**
+* **CE1: ISM/CGM theory**
 > Kohei Inayoshi, Suoqing Ji, Daniel Q. Wang, Lile Wang
 
 ### FAST proposal preparation team
