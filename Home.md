@@ -9,20 +9,22 @@ All the data of the observed 55 galaxies has been released on the [Data Release 
 
  The major science goals include but are not limited to the following:
 
-*A uniform set of HI images taken with FAST for HI-richest galaxies in the Local Volume.
+* A uniform set of HI images taken with FAST for HI-richest galaxies in the Local Volume.
 
-*First characterization of diffuse HI and HI clouds in the IGM/CGM of galaxies.
+* First characterization of diffuse HI and HI clouds in the IGM/CGM of galaxies.
 
-*A statistical measure of HI radial profiles in/above the CGM-disk interface.
+* A statistical measure of HI radial profiles in/above the CGM-disk interface.
 
-*Modification to the star formation law and star formation theories in galactic outer disks.
+* Modification to the star formation law and star formation theories in galactic outer disks.
 
-*A new census of HI-rich dwarf satellites.
+* A new census of HI-rich dwarf satellites.
 
-*Environmental effects that accrete or deplete gas in galaxies.
+* Environmental effects that accrete or deplete gas in galaxies.
 
 
 Below is a history of the program as a function of look-back time:
+> **May 2025**. The team has published 8 papers, and released the data cubes and moment images of all the 55 galaxies.
+
 > **Aug 2024**. The team has observed in total 55 galaxies from the parent sample, and published 3 papers. 
 
 > **Aug 2022-Aug 2023**, observations 2023. The team is going to map with 6 drift-scan depth:
