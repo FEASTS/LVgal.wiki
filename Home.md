@@ -23,7 +23,7 @@ All the data of the observed 55 galaxies has been released on the [Data Release 
 
 
 Below is a history of the program as a function of look-back time:
-> **May 2025**. The team has published 8 papers, and released the data cubes and moment images of all the 55 galaxies.
+> **May 2025**. The team has published 8 papers, and released the data cubes and moment images of all the observed 55 galaxies.
 
 > **Aug 2024**. The team has observed in total 55 galaxies from the parent sample, and published 3 papers. 
 
