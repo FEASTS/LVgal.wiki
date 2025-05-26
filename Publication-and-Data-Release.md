@@ -1,3 +1,8 @@
+All the data of the observed 55 galaxies has been released on the [Data Release Page](http://kavli.pku.edu.cn/~jwang/FEASTS_data.html). If you have any questions, please email Jing Wang.
+
+
+### Following is a list of published papers and their related data:
+
 8. [FEASTS Combined with Interferometry. IV. Mapping H I Emission to a Limit of NH I = 10^17.7 cm^‑2 in Seven Edge-on Galaxies](https://ui.adsabs.harvard.edu/#abs/2025ApJ...984...15Y/abstract),
 
 >> _Yang et al. 2025, ApJ, 984, 15_
