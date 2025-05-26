@@ -3,9 +3,6 @@
 
 The sample is  [an almost flux-complete sample](https://github.com/FEASTS/space/wiki/Sample-I:flux-limited) of 55 galaxies. These galaxies all have extended HI disks that can be relatively well resolved by FAST's beam of ~3 arcmin [(Wang et al. 2025)](https://ui.adsabs.harvard.edu/abs/2025ApJ...980...25W/abstract). The observation uses the fast-OTF mode with speed equivalent to drift, and covers the same field 6 times to reduce the contamination from RFI and other artifacts. The moment-0 images reach a typical 3-sigma depth of 5e17 cm^-2 (assuming 20 km/s line width). 
 
-All the data of the observed 55 galaxies has been released on the [Data Release Page](http://kavli.pku.edu.cn/~jwang/FEASTS_data.html). If you have any questions, please email Jing Wang.
-
-
 
  The major science goals include but are not limited to the following:
 
