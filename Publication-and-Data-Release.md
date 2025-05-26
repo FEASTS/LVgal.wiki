@@ -1,5 +1,6 @@
-### All the data cubes and moment maps of the observed 55 galaxies has been released [here](https://disk.pku.edu.cn/anyshare/en-us/link/AA1BB2183C95FA45E181E71D64377B7E04?_tb=none&expires_at=1970-01-01T08%3A00%3A00%2B08%3A00&item_type=&password_required=false&title=FEASTS_data&type=anonymous&verify_mobile=false). If you have any questions, please email Jing Wang.
-
+### All the data cubes and moment maps of the observed 55 galaxies has been released [here](https://disk.pku.edu.cn/anyshare/en-us/link/AA1BB2183C95FA45E181E71D64377B7E04?_tb=none&expires_at=1970-01-01T08%3A00%3A00%2B08%3A00&item_type=&password_required=false&title=FEASTS_data&type=anonymous&verify_mobile=false). 
+Please cite [Wang et al. (2025)](https://ui.adsabs.harvard.edu/abs/), if they are used in your study.
+If you have any questions, please email Jing Wang.
 
 ### Following is a list of published papers and advanced data therein:
 
