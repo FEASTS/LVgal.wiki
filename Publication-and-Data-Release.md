@@ -1,6 +1,8 @@
 8. [FEASTS Combined with Interferometry. IV. Mapping H I Emission to a Limit of NH I = 10^17.7 cm^‑2 in Seven Edge-on Galaxies](https://ui.adsabs.harvard.edu/#abs/2025ApJ...984...15Y/abstract),
->> _Yang et al. 2025, ApJ, 984, 15_
->> **Data:** https://disk.pku.edu.cn/link/AA7357B58B63A042268CACE652FD34639C
+
+> _Yang et al. 2025, ApJ, 984, 15_
+
+> **Data:** https://disk.pku.edu.cn/link/AA7357B58B63A042268CACE652FD34639C
 
 7. [FEASTS Combined with Interferometry. III. The Low Column Density H I Around M51 and Possibility of Turbulent-mixing Gas Accretion](https://ui.adsabs.harvard.edu/#abs/2025ApJ...982..151L/abstract),
 >> _Lin et al. 2025, ApJ, 982, 151_
