@@ -7,9 +7,11 @@ Note:
 
 ID | Project name | Targets | Conductor| Supporter | Publication
 | -- |:--------:|------|:------:|:------:|:------:|
-20 💚 | HI column density function of star-forming galaxies | all galaxies | Fangxiong Zhong | Jing Wang |
+22 💚 | Full HI distribution and kinematics in over 20 nearby galaxies with FEASTS+interferometry (jointly deconvovled) cubes | all galaxies with int data| 🐰  Xuchen Lin | Jing Wang| 
+21 💚 | HI column density function of star-forming galaxies | all galaxies | 🐰 Fangxiong Zhong | Jing Wang |
+20 💚 | Comparing observed and simulation predicted HI morphology at the 1e18 cm^-2 level | all galaxies | 🐰  Xuchen Lin | Jing Wang| 
 19 💚 | The radial inflow/velocity field modeling | all properly inclined galaxies | Enrico Di Teodoro | Jing Wang |
-18 💚 | Combining the 21-cm Emission Line and UV Absorption to Study HI in the CGM| all galaxies |  🐻 Zhijie Qu | Jing Wang |
+18 💚 | Combining the 21-cm Emission Line and UV Absorption to Study HI in the CGM| all galaxies |  Zhijie Qu | Jing Wang |
 17 :heartpulse: | An Observation+simulation Study of NHI rdial profile Down to 5e17 cm^-2 | all face-on galaxies | 🐰 Xuchen Lin | Jing Wang | Wang et al. 2025
 16 💚 | The Satellites around Targets of FEASTS | all galaxies | 🐰 student of Zhaowei Cai | Jie Wang |  
 15 💚 | Rotation curves out to half R_vir | all galaxies | 🐻 Toky H. Randriamampandry| Xuchen Lin, Jing Wang |
