@@ -22,7 +22,7 @@ ID | Project name | Targets | Conductor| Supporter | Publication
 8 💚 | A FAST+AKSAP study of the extraordinary HI tail in the N4532 group | N4532 | Lister Staveley-Smith | Jing Wang |
 7 :heartpulse: | The fate of HI and SFR in galactic mergers | N3169/65, N4725/44, N5194, N4631/56, etc | 🐰 Shun Wang | Karren Lee-Waddell, Jing Wang | S.Wang et al. 2025
 6 💙 | The distribution of H-alpha (SINGG) and HI in galaxies | N3521, N4517, N1055, N2967, 091-044 (UGC9299) | Ivy Wong | Gerhardt Meurer |
-5 💚 | Polar ring galaxies | N660, N4632  | 🐻 Xinkai Chen | Xu Kong, Jing Wang | 
+5 💚 | Polar ring galaxies | N660, N4632  | 🐻 Xinkai Chen | Xu Kong, Jing Wang | Deg et al. 2023
 4 💚 | DESI/BATC+FAST study of nearby galaxies | N628, N5194, N5907 |Hu Zou, Zhiming Zhou | Jing Wang | Wei et al. 2025
 3 :heartpulse: | Edge-on view of diffuse HI in and around galaxies | all edge-on galaxies | 🐰 Dong Yang | Jing Wang | Yang et al. 2025
 2 :heartpulse: | Quantifying the overal properties of diffuse HI | all face-on galaxies | 🐰 Xuchen Lin, Jing Wang |  | Wang et al. 2024a,b |
