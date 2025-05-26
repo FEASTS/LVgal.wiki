@@ -61,6 +61,7 @@
 * Gerhardt Meurer (UWA)
 * Se-Heon Oh (Sejiong Uni)
 * Nickolas Pingel (ANU)
+* Zhijie Qu (THU)
 * Li Shao (NAOC)
 * Yong Shi (NJU)
 * Lister Staveley-Smith (UWA)
